@@ -1,0 +1,85 @@
+/**
+ * The EMS menu, with the same keys and codes as the dev application's `packages/shared/src/modules.ts`.
+ * Each module's business logic is the plain-text file `logic/<menu key>/<module key>.md`.
+ */
+export const MENUS = [
+  {
+    key: 'shared',
+    name: 'Shared rules',
+    note: 'Rules used by many modules (the dev app keeps these in packages/shared).',
+    modules: [
+      { key: 'academic-calendar', code: 'SH-CAL', name: 'Academic calendar' },
+      { key: 'register-numbers', code: 'SH-REG', name: 'Register numbers' },
+      { key: 'grading-and-results', code: 'SH-GRD', name: 'Grading and results' },
+      { key: 'arrears-and-supplementary', code: 'SH-ARR', name: 'Arrears and supplementary' },
+      { key: 'mark-scales', code: 'SH-MRK', name: 'Mark scales' },
+      { key: 'glossary', code: 'GLOSSARY', name: 'Glossary' },
+    ],
+  },
+  {
+    key: 'setup',
+    name: 'Setup',
+    modules: [
+      { key: 'programmes-branches', code: 'SU-01', name: 'Programmes & Branches' },
+      { key: 'subjects', code: 'SU-02', name: 'Subjects' },
+      { key: 'students', code: 'SU-03', name: 'Students' },
+      { key: 'non-letter-grades', code: 'SU-04', name: 'Non-Letter Grade Classes' },
+      { key: 'semester-grades', code: 'SU-05', name: 'Semester Grade Scheme' },
+      { key: 'final-classification', code: 'SU-06', name: 'Final Classification Scheme' },
+      { key: 'staff', code: 'SU-07', name: 'Staff' },
+      { key: 'transfer-rejoin', code: 'SU-09', name: 'Transfer and Rejoin Handling' },
+      { key: 'exam-halls', code: 'SU-10', name: 'Exam Halls' },
+      { key: 'holidays', code: 'SU-11', name: 'Holidays' },
+      { key: 'institution-settings', code: 'SU-12', name: 'Institution Settings' },
+      { key: 'exam-settings', code: 'SU-13', name: 'Exam Settings' },
+      { key: 'result-publication', code: 'SU-14', name: 'Result Publication' },
+      { key: 'internal-test-settings', code: 'SU-15', name: 'Internal Test Settings' },
+      { key: 'user-privileges', code: 'SU-16', name: 'User Privileges' },
+      { key: 'academic-masters', code: 'SU-17', name: 'Entity Setting' },
+    ],
+  },
+  {
+    key: 'exam-preparation',
+    name: 'Exam Preparation',
+    modules: [
+      { key: 'nominal-roll', code: 'EP-01', name: 'Nominal Roll' },
+      { key: 'exam-application-forms', code: 'EP-03', name: 'Exam Application Forms' },
+      { key: 'qp-code-assignment', code: 'EP-04', name: 'Question Paper Code Assignment' },
+      { key: 'qp-setting-receipts', code: 'EP-05', name: 'Question Paper Setting and Receipts' },
+      { key: 'examiner-appointments', code: 'EP-06', name: 'Examiner Appointments' },
+      { key: 'exam-timetable', code: 'EP-07', name: 'Exam Timetable' },
+      { key: 'internal-test-timetable', code: 'EP-08', name: 'Internal Test Timetable' },
+      { key: 'seating-plans', code: 'EP-09', name: 'Seating Plans and Reports' },
+      { key: 'practical-schedules', code: 'EP-10', name: 'Practical Exam Schedules' },
+      { key: 'duty-allotments', code: 'EP-11', name: 'Duty Allotments and Claims' },
+      { key: 'internal-test-attendance', code: 'EP-12', name: 'Internal Test Attendance' },
+      { key: 'end-semester-attendance', code: 'EP-13', name: 'End Semester Attendance' },
+      { key: 'dummy-numbering', code: 'EP-14', name: 'Dummy Numbering' },
+      { key: 'internal-marks-processing', code: 'EP-15', name: 'Internal Marks Processing' },
+      { key: 'qp-template', code: 'EP-16', name: 'Question Paper Template' },
+    ],
+  },
+  {
+    key: 'results',
+    name: 'Results',
+    modules: [
+      { key: 'theory-mark-entry', code: 'RS-05', name: 'Theory Mark Entry (by Dummy No.)' },
+      { key: 'practical-mark-entry', code: 'RS-06', name: 'Practical Mark Entry (by Register No.)' },
+      { key: 'mark-entry', code: 'RS-04', name: 'Final Mark Review (Consolidated)' },
+      { key: 'unlock-uploaded-marks', code: 'RS-07', name: 'Unlock Uploaded Marks' },
+      { key: 'moderation', code: 'RS-01', name: 'Moderation Marks' },
+      { key: 'individual-mark-entry', code: 'RS-02', name: 'Individual Mark Entry' },
+      { key: 'consolidated-grade-sheet', code: 'RS-03', name: 'Consolidated Grade Sheet (UG)' },
+    ],
+  },
+  {
+    key: 'reports',
+    name: 'Reports',
+    modules: [{ key: 'student-strength-abstract', code: 'RP-01', name: 'Student Strength Abstract' }],
+  },
+  {
+    key: 'internal-staff',
+    name: 'Internal Staff',
+    modules: [{ key: 'faculty-workspace', code: 'IS-01', name: 'Faculty Dashboard, Attendance and Marks' }],
+  },
+]

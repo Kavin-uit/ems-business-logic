@@ -1,0 +1,53 @@
+# Internal Marks Processing (EP-15)
+
+Menu: Exam Preparation · Dev screen: `apps/client/src/features/internal-marks`, `apps/server/src/internal-marks` · Automation: `tests/exam-preparation/14-internal-marks-processing.spec.ts` (stub; covered in the full flow)
+
+## Purpose
+Records each student's final internal (continuous internal assessment, CIA) mark in every subject of the semester, so
+it can be added to the end-semester mark to make the subject's total (SH-MRK). Also records AB (absent for all
+assessment) and AS (shortage of attendance, not eligible to write the end-semester exam).
+
+## Who uses it
+- **Subject teacher / HOD**: works out the CIA mark from tests, assignments and attendance, submits it.
+- **COE office**: enters or imports the marks per batch and branch, checks them against the maximum, and freezes them
+  before results.
+
+## Before you start
+- The nominal roll of the cycle, batch and branch is saved (EP-01): only registered subjects take a mark.
+- Each subject's internal maximum is set (Subjects / scheme, SH-MRK), and Exam Settings hold the decimals allowed.
+
+## What it keeps
+For each cycle, student and subject: a mark, AB, AS, or nothing yet; who saved it and when.
+
+## Rules
+- **EP-15-R1** [DRAFT] A mark is entered only for a subject the student is registered for on the cycle's roll; no roll,
+  no marks ("There is no saved nominal roll for this cycle, batch and branch").
+- **EP-15-R2** [DRAFT] A mark lies between 0 and the subject's internal maximum, with at most the decimals set in Exam
+  Settings. Typing anything other than a number, AB or AS is refused.
+- **EP-15-R3** [DRAFT] AB means the student took none of the internal assessment; AS means shortage of attendance: an
+  AS student may not write the end-semester exam of that subject and must redo the course (SH-ARR).
+- **EP-15-R4** [DRAFT] Marks may be typed on the grid or imported from the screen's own Excel layout ("Export
+  Blank"); an import is checked first and saves nothing if any row is wrong. Empty cells change nothing.
+- **EP-15-R5** [DRAFT] Changing an internal mark after the result was finalized un-finalizes that result, so it is
+  checked again on Final Mark Review before publication.
+- **EP-15-R6** [DRAFT] An arrear student keeps the internal mark of their earlier attempt; they do not get a new one
+  (SH-ARR).
+- **EP-15-R7** [DRAFT] Internal marks are frozen before the end-semester results are processed; later changes need the
+  COE's approval and are logged.
+
+## Real-time scenarios
+- **Student with 68% attendance**: AS in every subject of the semester (or the subjects below the limit); they are not
+  allowed into the end-semester exam and repeat the course.
+- **Teacher submits a wrong mark after results**: the COE corrects it; the result is re-checked and, if published,
+  revised.
+- **Student absent for every internal test on medical grounds**: AB unless the HOD grants a retest.
+- **Arrear paper in a later cycle**: the old internal mark is reused with the new end-semester mark.
+
+## Open questions for the owner
+- How is the CIA mark worked out (best two of three tests? tests + assignments + attendance?) and should the app
+  compute it from Internal Test Attendance and test marks instead of taking one final mark?
+- What attendance percentage gives AS (75%? with condonation from 65%?), and is AS per subject or per semester?
+- Does an arrear student keep the old internal mark, or can they improve it (e.g. a new internal for a redo course)?
+
+## Known app gaps
+- (none recorded yet)

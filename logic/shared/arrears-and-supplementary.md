@@ -1,0 +1,63 @@
+# Arrears and supplementary exams (SH-ARR)
+
+Used by: SU-02 Subjects, SU-12 Exam Settings, EP-01 Nominal Roll, EP-02 Exam Application Forms, EP-03 Question Paper Code Assignment, EP-06 Exam Timetable, EP-14 Internal Marks Processing, RS-01 Mark Entry, RS-02 Moderation, RS-04 Consolidated Grade Sheet
+
+## Purpose
+A student who does not pass a subject must write it again until they pass. These rules say what makes an arrear, when
+it is written again, what marks it carries, and how the supplementary exam after the final semester works.
+
+## Rules
+- **SH-ARR-R1** [DRAFT] A subject becomes an **arrear** when the latest decided attempt at it is a re-appear (U) or an
+  absence (UA). A pending result or a withheld (WH) result does not make an arrear by itself. A pass clears it.
+- **SH-ARR-R2** [DRAFT] Attempts are matched by **subject code**: if the same code is offered again in a later year,
+  it is the same paper for arrear purposes.
+- **SH-ARR-R3** [DRAFT] An arrear is put on the **very next** cycle's nominal roll automatically, as "Arrear", without
+  anyone typing it, and stays on every following roll until it is passed. Exception: a subject marked "re-attempt only
+  in its respective odd / even semester" is offered only in end-semester cycles of the same half (an odd-semester
+  subject in Odd cycles); it may still be written in a supplementary exam.
+- **SH-ARR-R4** [DRAFT] When "enrol regular and arrear subjects mandatorily" is on (Exam Settings), an arrear cannot be
+  taken off the roll by hand; when it is off, the COE office may drop it for that cycle.
+- **SH-ARR-R5** [DRAFT] An arrear is written on the **arrear fee** of the subject (not the regular exam fee).
+- **SH-ARR-R6** [DRAFT] The internal mark (CIA) of an arrear attempt is **carried over** from the student's earlier
+  attempt; the student writes only the end-semester exam again. Exam Settings may limit for how many attempts the
+  internal mark is carried; after that the student redoes the course internals. (See open questions.)
+- **SH-ARR-R7** [DRAFT] A **question paper code belongs to one exam cycle**. An arrear written in a later cycle gets a
+  new Q.P. code for that cycle, even when the subject is the same; a code already used in another cycle is refused.
+- **SH-ARR-R8** [DRAFT] Moderation is applied only to regular papers of the cycle; an arrear attempt is never moderated.
+- **SH-ARR-R9** [DRAFT] A **supplementary exam** is held after the final semester's results for students who still
+  have arrears. Its roll holds arrears only, no regular papers. It belongs to the same academic half as the final
+  semester (SH-CAL-R3). Students who passed everything are not on it.
+- **SH-ARR-R10** [DRAFT] A supplementary exam runs the same chain as any exam (roll, applications, Q.P. code,
+  timetable, attendance, dummy numbers, marks, publication), but may skip what does not apply (internal tests,
+  seating for very few candidates, moderation). Question paper setting and examiner appointment may reuse the
+  arrangements of the paper's earlier exam.
+- **SH-ARR-R11** [DRAFT] Clearing an arrear updates the grade sheet with the new grade (SH-GRD-R7) and makes the
+  student "cleared with arrear" for classification (SH-GRD-R8).
+
+## Worked examples
+From the batch-2022 marks plan:
+
+| Student | Subject | Attempts | What happens |
+| --- | --- | --- | --- |
+| Bharath Kumar (CSE) | CS1003 | Sem 1 ESE 22 (fail) → Sem 2 ESE 38 (pass) | arrear on the semester-2 roll only |
+| Naveen Kumar (ECE) | EC2002 | Sem 2 absent (UA) → Sem 3 ESE 41 (pass) | absence is an arrear like a fail |
+| Arun Prasad (CSE) | CS3006 (lab) | Sem 3 ESE 15/40 (fail) → Sem 4 ESE 28 (pass) | labs come back too |
+| Gayathri Devi (ECE) | EC5001 | Sem 5 fail → Sem 6 fail → Sem 7 pass | stays on every roll until passed |
+| Divya Lakshmi (CSE) | CS7002 | Sem 7 fail → Sem 8 fail → Supplementary JUN/JUL 2026 pass | only candidate of the supplementary exam |
+
+- Q.P. codes for one subject: QPCS1003 in semester 1's exam, a new code (e.g. QPCS1003A2) when written as an arrear
+  in semester 2's exam, another (QPCS7002S) in the supplementary exam.
+- Divya Lakshmi cannot get a printable consolidated grade sheet after semester 8 (one subject not cleared); after the
+  supplementary result is published she can.
+
+## Open questions for the owner
+- Is the internal mark of an arrear carried over automatically, and for how many attempts (Anna University: carried
+  until passed)? Is there an "improvement of internals" option?
+- Who may sit a supplementary exam: only final-semester students, or any student with arrears? How many arrears at most?
+- If the syllabus/regulation changes, does an arrear student write the old paper or an equivalent new one?
+- Is there a maximum period (e.g. programme length + 3 years) after which arrears can no longer be written?
+
+## Known app gaps
+- (seen in code 2026-12-23) The app does not carry internal marks: an arrear attempt reads internal marks of its own
+  cycle only, so they must be entered again. The Exam Settings value "Attempts to carry internal marks" is not used
+  anywhere in the server (SH-ARR-R6).
