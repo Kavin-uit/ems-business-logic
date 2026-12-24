@@ -27,19 +27,19 @@ Practical** with each maximum), the status (Draft / Uploaded) and, per student, 
   courses are entered here; written papers go through RS-05.
 - **RS-06-R2** [DRAFT] The mark is either one total, or a record mark plus a practical-exam mark. In the split mode the
   two maxima must add up to the course's valuation maximum and both marks are needed for each student.
-- **RS-06-R3** [DRAFT] No mark may exceed its maximum. The total is converted to the end semester maximum on upload
+- **RS-06-R3** [CONFIRMED 2026-12-24] No mark may exceed its maximum. The total is converted to the end semester maximum on upload
   (SH-MRK).
 - **RS-06-R4** [DRAFT] A student's status is a mark, **AB** (absent for the practical) or **WH** (withheld).
 - **RS-06-R5** [DRAFT] A student's mark is kept in only one sheet; when sheets are split by section or range, a
   student already in another sheet cannot be entered again.
-- **RS-06-R6** [DRAFT] Upload needs every student entered, both examiners, the date (not in the future) and session.
+- **RS-06-R6** [CONFIRMED 2026-12-24] Upload needs every student entered, both examiners, the date (not in the future) and session.
   The internal and external examiners must be different people.
-- **RS-06-R7** [DRAFT] Upload writes the end semester mark and locks the sheet; only an unlock with a reason (RS-07)
+- **RS-06-R7** [CONFIRMED 2026-12-24] Upload writes the end semester mark and locks the sheet; only an unlock with a reason (RS-07)
   reopens it, and a re-upload sends the result back for review on Final Mark Review (RS-04).
 - **RS-06-R8** [DRAFT] For a theory-cum-practical course the practical part is combined with the theory part (RS-05)
   in the course's weightage, normally theory 70 : practical 30. Absent or withheld in either part stands for the whole
   course.
-- **RS-06-R9** [DRAFT] Published cycles cannot be changed; concurrent saves of one sheet are refused for the second
+- **RS-06-R9** [CONFIRMED 2026-12-24] Published cycles cannot be changed; concurrent saves of one sheet are refused for the second
   person.
 
 ## Real-time scenarios

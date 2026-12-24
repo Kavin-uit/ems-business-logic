@@ -35,17 +35,17 @@ question, or AB / WH.
 - **RS-05-R4** [DRAFT] Once any mark is entered against a template, its questions cannot change.
 - **RS-05-R5** [DRAFT] One sheet is one bundle of up to 30 scripts of one Q.P. code. A dummy number belongs to only one
   sheet; it must be a dummy number actually given for that Q.P. code.
-- **RS-05-R6** [DRAFT] A question's mark cannot exceed that question's maximum. For an either/or question only one
+- **RS-05-R6** [CONFIRMED 2026-12-24] A question's mark cannot exceed that question's maximum. For an either/or question only one
   choice may carry marks. The script total cannot exceed the valuation maximum.
 - **RS-05-R7** [DRAFT] A script's status is a mark, **AB** (absent) or **WH** (withheld for malpractice); AB or WH
   carries no question marks (SH-MRK).
-- **RS-05-R8** [DRAFT] A sheet can be saved as a draft at any time. Upload needs every script entered, the examiner,
+- **RS-05-R8** [CONFIRMED 2026-12-24] A sheet can be saved as a draft at any time. Upload needs every script entered, the examiner,
   the date (not in the future) and session of valuation; examiner and chief examiner must be different people.
-- **RS-05-R9** [DRAFT] Upload writes each student's valuation mark (VAL) and the converted end semester mark (ESE), and
+- **RS-05-R9** [CONFIRMED 2026-12-24] Upload writes each student's valuation mark (VAL) and the converted end semester mark (ESE), and
   locks the sheet. A locked sheet changes only after an unlock with a written reason (RS-07).
-- **RS-05-R10** [DRAFT] Re-uploading a corrected sheet cancels the "finalized" state of the affected results, so they
+- **RS-05-R10** [CONFIRMED 2026-12-24] Re-uploading a corrected sheet cancels the "finalized" state of the affected results, so they
   must be reviewed again on Final Mark Review (RS-04).
-- **RS-05-R11** [DRAFT] Once the cycle's results are published, no sheet of that cycle can be saved, uploaded or
+- **RS-05-R11** [CONFIRMED 2026-12-24] Once the cycle's results are published, no sheet of that cycle can be saved, uploaded or
   unlocked.
 - **RS-05-R12** [DRAFT] Two people keying the same sheet: the second save is refused, so nobody overwrites another's
   marks without knowing.

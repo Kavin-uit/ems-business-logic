@@ -32,14 +32,14 @@ batch, branch, regular / arrear / both, Q.P. code.
   complete (not pending) and is finalized by Update like any other.
 - **RS-04-R3** [DRAFT] Withheld gives WH (no grade until decided); internal AB or AS (attendance shortage) cannot pass
   (SH-MRK).
-- **RS-04-R4** [DRAFT] A result with a mark still missing is **pending** and cannot be finalized.
-- **RS-04-R5** [DRAFT] **Update** finalizes every result shown that is complete and not yet finalized; already
+- **RS-04-R4** [CONFIRMED 2026-12-24] A result with a mark still missing is **pending** and cannot be finalized.
+- **RS-04-R5** [CONFIRMED 2026-12-24] **Update** finalizes every result shown that is complete and not yet finalized; already
   finalized ones are left alone. Nothing to finalize is refused with a message.
-- **RS-04-R6** [DRAFT] Any later change to a result's internal mark or uploaded end semester mark removes its finalized
+- **RS-04-R6** [CONFIRMED 2026-12-24] Any later change to a result's internal mark or uploaded end semester mark removes its finalized
   mark: it must be reviewed and finalized again.
 - **RS-04-R7** [DRAFT] Only finalized results are used by Moderation (RS-01) and can be corrected on Individual Mark
   Entry (RS-02).
-- **RS-04-R8** [DRAFT] Once the cycle's results are published, nothing here can be finalized or changed; the results
+- **RS-04-R8** [CONFIRMED 2026-12-24] Once the cycle's results are published, nothing here can be finalized or changed; the results
   must be unpublished first (Result Publication).
 - **RS-04-R9** [DRAFT] Marks are not typed on this screen; it is a review, with an Excel export of the same sheet.
 
