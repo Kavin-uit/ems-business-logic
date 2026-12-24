@@ -22,18 +22,18 @@ order, the pattern, the arrangement, the shuffle and its seed, the paper order, 
 seat number, and whether the plan is locked.
 
 ## Rules
-- **EP-09-R1** [DRAFT] Every student writing in the session gets exactly one seat, and no two students share a seat.
+- **EP-09-R1** [CONFIRMED 2026-12-24] Every student writing in the session gets exactly one seat, and no two students share a seat.
   A student registered for two papers in one session is seated once (that is a timetable clash, EP-07-R5).
-- **EP-09-R2** [DRAFT] Damaged seats are never used; a hall's capacity is its usable seats.
-- **EP-09-R3** [DRAFT] Two papers share the benches at a time (A and B): "A,B → A,B", "B,A → B,A" or "A,A → B,B" (whole
+- **EP-09-R2** [CONFIRMED 2026-12-24] Damaged seats are never used; a hall's capacity is its usable seats.
+- **EP-09-R3** [CONFIRMED 2026-12-24] Two papers share the benches at a time (A and B): "A,B → A,B", "B,A → B,A" or "A,A → B,B" (whole
   benches alternate). When a paper has no partner left, the other side of the bench stays empty, so two students of the
   same paper never sit side by side. "FIT" fills seats in order with no pattern.
 - **EP-09-R4** [DRAFT] Within a paper students are seated by register number, optionally grouped by branch, section or
   gender. Shuffle mixes students of the same paper within each hall or across all halls; the same seed gives the same
   plan again.
-- **EP-09-R5** [DRAFT] If the halls chosen are too small, the students without a seat are listed; the plan must not be
+- **EP-09-R5** [CONFIRMED 2026-12-24] If the halls chosen are too small, the students without a seat are listed; the plan must not be
   used until every student is seated.
-- **EP-09-R6** [DRAFT] A locked plan cannot be changed or deleted; it must be unlocked first (recorded in the audit
+- **EP-09-R6** [CONFIRMED 2026-12-24] A locked plan cannot be changed or deleted; it must be unlocked first (recorded in the audit
   log). Plans are locked once printed and given to the halls.
 - **EP-09-R7** [DRAFT] Attendance sheets (EP-12, EP-13) and duty allotments (EP-11) read the hall and seat from the
   saved plan.
@@ -53,4 +53,6 @@ seat number, and whether the plan is locked.
 - Is the plan shown to students before the exam (notice board) or only at the hall door?
 
 ## Known app gaps
-- (none recorded yet)
+- Halls too small (EP-09-R5): the screen gives only a count of students without a seat, not who they are, and Save
+  stays enabled: it asks "... have no seat because the halls are too small. Save anyway?" and saves the incomplete
+  plan on OK; the server does not refuse it either (seen 2026-12-24).

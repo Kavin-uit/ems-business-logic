@@ -54,6 +54,9 @@ register).
   another one?
 - When the same subject is written as regular by one batch and arrear by an older batch in the same cycle, is it one
   Q.P. (one paper) or two?
+- The app keeps ONE Q.P. code per subject and replaces it when a later arrear or supplementary exam gives the subject
+  a new code, so an earlier cycle's screens (e.g. semester 1 Internal Test Attendance) now show the later code
+  (CS1003 shows QPCS1003A2). Should a past cycle keep showing the code it was written under? (EP-04-R1; seen 2026-12-24)
 
 ## Known app gaps
 - (none recorded yet)

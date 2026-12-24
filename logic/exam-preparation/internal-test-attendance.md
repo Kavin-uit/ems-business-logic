@@ -18,11 +18,11 @@ AB for that test's mark and can be considered for a retest.
 For each cycle, test and subject: each student's Present / Absent, who entered it and when.
 
 ## Rules
-- **EP-12-R1** [DRAFT] Attendance is taken only for papers on the test's timetable (written papers: Theory and
+- **EP-12-R1** [CONFIRMED 2026-12-24] Attendance is taken only for papers on the test's timetable (written papers: Theory and
   Theory-cum-practical, EP-08-R2). A subject taken off the timetable can no longer take attendance.
-- **EP-12-R2** [DRAFT] The students on the sheet are those who write the subject: the students of the branch in that
+- **EP-12-R2** [CONFIRMED 2026-12-24] The students on the sheet are those who write the subject: the students of the branch in that
   semester (for an elective, those who chose it). A student who does not write the subject cannot be marked.
-- **EP-12-R3** [DRAFT] Everyone is present until marked absent; saving replaces the whole sheet of that paper.
+- **EP-12-R3** [CONFIRMED 2026-12-24] Everyone is present until marked absent; saving replaces the whole sheet of that paper.
 - **EP-12-R4** [DRAFT] An absent student's test mark is AB, not zero (SH-MRK). Whether AB counts as zero in the CIA
   average is decided by the internal mark rules (EP-15).
 - **EP-12-R5** [DRAFT] A student absent on medical or on-duty grounds (sports, symposium) is still recorded absent;
@@ -39,6 +39,8 @@ For each cycle, test and subject: each student's Present / Absent, who entered i
 - Is there a retest for students absent from an internal test (medical / OD), and how is its mark recorded?
 - Does internal test attendance count towards the attendance percentage that decides eligibility (AS, shortage)?
 - How late may a student enter an internal test and still be marked present?
+- MODEL has no attendance in Internal Test Settings, yet this screen still lists its papers and lets attendance be
+  taken. Should a test without attendance be offered here at all? (seen 2026-12-24)
 
 ## Known app gaps
 - The sheet lists every student of the branch and semester (no nominal roll is used), so an elective's sheet also

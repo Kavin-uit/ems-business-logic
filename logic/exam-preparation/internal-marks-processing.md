@@ -20,20 +20,22 @@ assessment) and AS (shortage of attendance, not eligible to write the end-semest
 For each cycle, student and subject: a mark, AB, AS, or nothing yet; who saved it and when.
 
 ## Rules
-- **EP-15-R1** [DRAFT] A mark is entered only for a subject the student is registered for on the cycle's roll; no roll,
+- **EP-15-R1** [CONFIRMED 2026-12-24] A mark is entered only for a subject the student is registered for on the cycle's roll; no roll,
   no marks ("There is no saved nominal roll for this cycle, batch and branch").
-- **EP-15-R2** [DRAFT] A mark lies between 0 and the subject's internal maximum, with at most the decimals set in Exam
+- **EP-15-R2** [CONFIRMED 2026-12-24] A mark lies between 0 and the subject's internal maximum, with at most the decimals set in Exam
   Settings. Typing anything other than a number, AB or AS is refused.
 - **EP-15-R3** [DRAFT] AB means the student took none of the internal assessment; AS means shortage of attendance: an
   AS student may not write the end-semester exam of that subject and must redo the course (SH-ARR).
-- **EP-15-R4** [DRAFT] Marks may be typed on the grid or imported from the screen's own Excel layout ("Export
+- **EP-15-R4** [CONFIRMED 2026-12-24] Marks may be typed on the grid or imported from the screen's own Excel layout ("Export
   Blank"); an import is checked first and saves nothing if any row is wrong. Empty cells change nothing.
 - **EP-15-R5** [DRAFT] Changing an internal mark after the result was finalized un-finalizes that result, so it is
   checked again on Final Mark Review before publication.
 - **EP-15-R6** [CONFIRMED 2026-12-24] An arrear student keeps the internal mark of their earlier attempt, carried
   over automatically into the arrear cycle (including the supplementary exam); they do not get a new one and nobody
   re-enters it (SH-ARR-R6).
-- **EP-15-R7** [DRAFT] Internal marks are frozen before the end-semester results are processed; later changes need the
+- **EP-15-R7** [CONFIRMED 2026-12-24] Once the cycle's results are published, internal marks of that cycle are frozen
+  like every other mark: a change is refused until the results are unpublished (Result Publication).
+- **EP-15-R7a** [DRAFT] Internal marks are frozen before the end-semester results are processed; later changes need the
   COE's approval and are logged.
 
 ## Real-time scenarios
@@ -48,7 +50,11 @@ For each cycle, student and subject: a mark, AB, AS, or nothing yet; who saved i
 - How is the CIA mark worked out (best two of three tests? tests + assignments + attendance?) and should the app
   compute it from Internal Test Attendance and test marks instead of taking one final mark?
 - What attendance percentage gives AS (75%? with condonation from 65%?), and is AS per subject or per semester?
+- A mark with more decimals than Exam Settings allows (0 here) is rounded by the app (35.5 becomes 36) instead of
+  being refused. Is rounding acceptable, or must it be refused? (EP-15-R2; seen 2026-12-24 in the dev code)
 
 ## Known app gaps
+- (seen in code 2026-12-24, app 5d09268) Internal marks of a cycle whose results are **published** can still be typed,
+  imported and saved: nothing on this screen checks publication (EP-15-R7).
 - (2026-12-24) Internal marks of an earlier attempt are not carried into the arrear cycle (EP-15-R6), and this screen
   offers semester cycles only, so a supplementary candidate's CIA can neither be carried nor entered (see SH-ARR).

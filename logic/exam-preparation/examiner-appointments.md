@@ -20,20 +20,21 @@ One appointment per examiner per subject: cycle, subject, mode (Theory, Practica
 reference number, letter date, up to five valuation dates (each FN or AN), and the number of scripts (empty: all).
 
 ## Rules
-- **EP-06-R1** [DRAFT] An examiner can be appointed only for a subject with students registered in the cycle
+- **EP-06-R1** [CONFIRMED 2026-12-24] An examiner can be appointed only for a subject with students registered in the cycle
   ("Nobody has registered for that subject in this cycle").
 - **EP-06-R2** [DRAFT] The mode follows the subject: theory papers are valued (Theory), labs and projects are examined
   (Practical), theory-cum-practical subjects may need both.
-- **EP-06-R3** [DRAFT] At most five valuation dates per appointment, no date and session twice, none before the letter
+- **EP-06-R3** [CONFIRMED 2026-12-24] At most five valuation dates per appointment, no date and session twice, none before the letter
   date (the letter's own day is allowed).
 - **EP-06-R4** [DRAFT] The scripts given to the examiners of a subject should add up to the scripts to be valued:
   the students who appeared, not the absentees. Empty means the examiner values every script of the subject.
-- **EP-06-R5** [DRAFT] The reference number reads `<INST>/COE/<board>/<THRY|PRAC|THPR>/<year>/<nnn>`, with `SUPPL/`
+- **EP-06-R5** [CONFIRMED 2026-12-24] The reference number reads `<INST>/COE/<board>/<THRY|PRAC|THPR>/<year>/<nnn>`, with `SUPPL/`
   before the year in a supplementary cycle; it is a running number, unique in the cycle.
 - **EP-06-R6** [DRAFT] An appointment stays in its cycle. Contact details of examiners show only to users allowed to
   see them.
 - **EP-06-R7** [DRAFT] A practical exam is conducted by one internal and one external examiner, named on its sitting
   (EP-10); the external examiner's appointment letter for that subject is issued here.
+- **EP-06-R8** [CONFIRMED 2026-12-24] The same examiner cannot be appointed twice for one subject in a cycle.
 
 ## Real-time scenarios
 - **Examiner falls ill on the valuation day**: the COE appoints another examiner for the remaining scripts (script
@@ -51,3 +52,6 @@ reference number, letter date, up to five valuation dates (each FN or AN), and t
 ## Known app gaps
 - The script count shown is every registered student's, not those who attended; the devs plan to subtract
   absentees later (seen 2026-12-23).
+- A reference number already used in the cycle is refused, but with the wrong message: "This examiner is already
+  appointed for this subject." instead of "That reference number is already used in this cycle." (EP-06-R5; seen
+  2026-12-24 on screen, a different examiner with the plan's reference number). Nothing is saved.
