@@ -52,4 +52,7 @@ translation is needed, date received, Used / Not used, remarks, and (optionally)
 - What remuneration is paid per paper set and per answer scheme, and is it claimed here or under Duty Claims?
 
 ## Known app gaps
-- (none recorded yet)
+- (2026-12-24) A request under a reference number already used in the cycle is refused with the wrong message: "This set
+  of the paper already has a request. Choose another set name or edit that request." instead of "That reference number is
+  already used in this cycle." (EP-05-R5). Same mistake as in Examiner Appointments (EP-06-R5). Seen on screen, app main
+  5d09268.
