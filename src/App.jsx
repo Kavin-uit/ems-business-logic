@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Markdown } from './components/Markdown.jsx'
-import { allModules, pathOf, readme } from './lib/logic.js'
+import { allModules, findings, pathOf, readme } from './lib/logic.js'
 import { MENUS } from './modules.js'
 
 /** The page from the address: `#/<menu>/<module>`, or the overview when empty. */
@@ -26,10 +26,21 @@ function Counts({ counts, missing }) {
   )
 }
 
-function Sidebar({ modules, current }) {
+function Sidebar({ modules, current, found }) {
+  const link = (href, active) => `flex items-center justify-between gap-2 rounded px-2 py-1 font-semibold ${active ? 'bg-indigo-600 text-white' : 'text-slate-700 hover:bg-slate-100'}`
   return (
     <nav className="flex flex-col gap-4 p-3 text-[13.5px]">
-      <a href="#/" className={`rounded px-2 py-1 font-semibold ${current === null ? 'bg-indigo-600 text-white' : 'text-slate-700 hover:bg-slate-100'}`}>Overview</a>
+      <div className="space-y-0.5">
+        <a href="#/" className={link('#/', current === null)}>Overview</a>
+        <a href="#/bugs" className={link('#/bugs', current === 'bugs')}>
+          App bugs found
+          {current !== 'bugs' && <span className="rounded bg-rose-100 px-1.5 text-[11px] text-rose-800 tabular-nums">{found.bugs.length}</span>}
+        </a>
+        <a href="#/questions" className={link('#/questions', current === 'questions')}>
+          Open questions
+          {current !== 'questions' && <span className="rounded bg-sky-100 px-1.5 text-[11px] text-sky-800 tabular-nums">{found.questions.length}</span>}
+        </a>
+      </div>
       {MENUS.map((menu) => (
         <div key={menu.key}>
           <div className="px-2 pb-1 text-[11px] font-bold uppercase tracking-wider text-slate-500">{menu.name}</div>
@@ -52,23 +63,31 @@ function Sidebar({ modules, current }) {
   )
 }
 
-function Overview({ modules }) {
+function Overview({ modules, found }) {
   const total = modules.reduce((t, m) => ({ draft: t.draft + m.counts.draft, confirmed: t.confirmed + m.counts.confirmed, questions: t.questions + m.counts.questions }), { draft: 0, confirmed: 0, questions: 0 })
   const missing = modules.filter((m) => m.text === null).length
   return (
     <div>
-      <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-5">
         {[
-          ['Confirmed rules', total.confirmed, 'text-emerald-700'],
-          ['Draft rules', total.draft, 'text-amber-700'],
-          ['Open questions', total.questions, 'text-sky-700'],
-          ['Modules not written', missing, 'text-rose-700'],
-        ].map(([label, n, tone]) => (
-          <div key={label} className="rounded-lg border border-slate-200 bg-white p-3">
-            <div className={`text-2xl font-bold tabular-nums ${tone}`}>{n}</div>
-            <div className="text-xs text-slate-500">{label}</div>
-          </div>
-        ))}
+          ['Confirmed rules', total.confirmed, 'text-emerald-700', null],
+          ['Draft rules', total.draft, 'text-amber-700', null],
+          ['Open questions', found.questions.length, 'text-sky-700', '#/questions'],
+          ['App bugs found', found.bugs.length, 'text-rose-700', '#/bugs'],
+          ['Modules not written', missing, 'text-slate-700', null],
+        ].map(([label, n, tone, href]) => {
+          const body = (
+            <>
+              <div className={`text-2xl font-bold tabular-nums ${tone}`}>{n}</div>
+              <div className="text-xs text-slate-500">{label}</div>
+            </>
+          )
+          return href ? (
+            <a key={label} href={href} className="rounded-lg border border-slate-200 bg-white p-3 hover:border-indigo-300">{body}</a>
+          ) : (
+            <div key={label} className="rounded-lg border border-slate-200 bg-white p-3">{body}</div>
+          )
+        })}
       </div>
       <Markdown text={readme()} />
     </div>
@@ -94,6 +113,37 @@ function ModulePage({ module }) {
       </div>
       <Markdown text={module.text} />
     </article>
+  )
+}
+
+/** Every app bug found or every open question, grouped by menu and module, each linking to its module. */
+function FindingsPage({ items, kind }) {
+  const bugs = kind === 'bugs'
+  const groups = MENUS.map((menu) => ({ menu, items: items.filter((i) => i.module.menu.key === menu.key) })).filter((g) => g.items.length > 0)
+  return (
+    <div>
+      <h1 className="mb-1 text-2xl font-bold text-slate-900">{bugs ? 'App bugs found' : 'Open questions for the owner'}</h1>
+      <p className="mb-5 text-sm text-slate-500">
+        {bugs
+          ? `${items.length} places where the EMS app breaks or misses a rule, from every module's "Known app gaps". Report them to the dev team.`
+          : `${items.length} questions still to be answered by the owner, from every module's "Open questions". An answer becomes a CONFIRMED rule in that module.`}
+      </p>
+      {groups.map(({ menu, items: list }) => (
+        <section key={menu.key} className="mb-6">
+          <h2 className="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-500">{menu.name}</h2>
+          <ol className="space-y-2">
+            {list.map(({ module: m, text }, i) => (
+              <li key={`${m.key}-${i}`} className={`rounded-lg border bg-white p-3 ${bugs ? 'border-rose-200' : 'border-sky-200'}`}>
+                <a href={`#/${m.menu.key}/${m.key}`} className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-700 hover:underline">
+                  <span className="font-mono text-slate-400">{m.code}</span>{m.name}
+                </a>
+                <div className="text-[13.5px]"><Markdown text={text} /></div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+    </div>
   )
 }
 
@@ -130,14 +180,17 @@ export default function App() {
   const route = useRoute()
   const [query, setQuery] = useState('')
   const modules = useMemo(() => allModules(), [])
-  const current = route.length === 2 ? `${route[0]}/${route[1]}` : null
+  const found = useMemo(() => findings(modules), [modules])
+  const page = route.length === 1 && (route[0] === 'bugs' || route[0] === 'questions') ? route[0] : null
+  const current = route.length === 2 ? `${route[0]}/${route[1]}` : page
   const module = modules.find((m) => `${m.menu.key}/${m.key}` === current)
   const results = useMemo(() => (query.trim() ? search(modules, query) : null), [modules, query])
 
   useEffect(() => {
-    document.title = module ? `${module.code} ${module.name} · EMS business logic` : 'EMS business logic'
+    const titles = { bugs: 'App bugs found', questions: 'Open questions' }
+    document.title = module ? `${module.code} ${module.name} · EMS business logic` : page ? `${titles[page]} · EMS business logic` : 'EMS business logic'
     window.scrollTo(0, 0)
-  }, [module])
+  }, [module, page])
 
   return (
     <div className="flex h-screen flex-col bg-slate-50">
@@ -154,11 +207,19 @@ export default function App() {
       </header>
       <div className="flex min-h-0 flex-1">
         <aside className="w-80 shrink-0 overflow-y-auto border-r border-slate-200 bg-white">
-          <Sidebar modules={modules} current={current} />
+          <Sidebar modules={modules} current={current} found={found} />
         </aside>
         <main className="min-w-0 flex-1 overflow-y-auto">
           <div className="mx-auto max-w-4xl px-8 py-6">
-            {results ? <SearchResults results={results} query={query} /> : module ? <ModulePage module={module} /> : <Overview modules={modules} />}
+            {results ? (
+              <SearchResults results={results} query={query} />
+            ) : module ? (
+              <ModulePage module={module} />
+            ) : page ? (
+              <FindingsPage items={page === 'bugs' ? found.bugs : found.questions} kind={page} />
+            ) : (
+              <Overview modules={modules} found={found} />
+            )}
           </div>
         </main>
       </div>

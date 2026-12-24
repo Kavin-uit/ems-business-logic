@@ -31,3 +31,24 @@ export function allModules() {
     }),
   )
 }
+
+/**
+ * The list items under one "## <heading>" of a file, each as one line of text (an item's indented continuation lines
+ * are joined to it). Placeholders such as "(none recorded yet)" are left out.
+ */
+export function sectionItems(text, heading) {
+  if (!text) return []
+  const section = text.split(new RegExp(`^## ${heading}\\s*$`, 'm'))[1]?.split(/^## /m)[0] ?? ''
+  const items = []
+  for (const line of section.split('\n')) {
+    if (/^- /.test(line)) items.push(line.slice(2).trim())
+    else if (/^\s+\S/.test(line) && items.length > 0) items[items.length - 1] += ` ${line.trim()}`
+  }
+  return items.filter((i) => !/^\(none/i.test(i))
+}
+
+/** Every known app gap (bug found) and every open question, with the module each belongs to, in menu order. */
+export function findings(modules) {
+  const of = (heading) => modules.flatMap((m) => sectionItems(m.text, heading).map((text) => ({ module: m, text })))
+  return { bugs: of('Known app gaps'), questions: of('Open questions for the owner') }
+}
