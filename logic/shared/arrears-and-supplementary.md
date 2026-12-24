@@ -18,9 +18,11 @@ it is written again, what marks it carries, and how the supplementary exam after
 - **SH-ARR-R4** [DRAFT] When "enrol regular and arrear subjects mandatorily" is on (Exam Settings), an arrear cannot be
   taken off the roll by hand; when it is off, the COE office may drop it for that cycle.
 - **SH-ARR-R5** [DRAFT] An arrear is written on the **arrear fee** of the subject (not the regular exam fee).
-- **SH-ARR-R6** [DRAFT] The internal mark (CIA) of an arrear attempt is **carried over** from the student's earlier
-  attempt; the student writes only the end-semester exam again. Exam Settings may limit for how many attempts the
-  internal mark is carried; after that the student redoes the course internals. (See open questions.)
+- **SH-ARR-R6** [CONFIRMED 2026-12-24] The internal mark (CIA) of an arrear attempt, in a later end-semester exam or
+  the supplementary exam, is **carried over automatically** from the student's earlier attempt: nobody re-enters it
+  and the student is not assessed again; they write only the end-semester exam.
+- **SH-ARR-R6a** [DRAFT] Exam Settings may limit for how many attempts the internal mark is carried; after that the
+  student redoes the course internals. (See open questions.)
 - **SH-ARR-R7** [DRAFT] A **question paper code belongs to one exam cycle**. An arrear written in a later cycle gets a
   new Q.P. code for that cycle, even when the subject is the same; a code already used in another cycle is refused.
 - **SH-ARR-R8** [DRAFT] Moderation is applied only to regular papers of the cycle; an arrear attempt is never moderated.
@@ -51,8 +53,8 @@ From the batch-2022 marks plan:
   supplementary result is published she can.
 
 ## Open questions for the owner
-- Is the internal mark of an arrear carried over automatically, and for how many attempts (Anna University: carried
-  until passed)? Is there an "improvement of internals" option?
+- For how many attempts is the internal mark carried (Anna University: until passed)? Is there an "improvement of
+  internals" option?
 - Who may sit a supplementary exam: only final-semester students, or any student with arrears? How many arrears at most?
 - If the syllabus/regulation changes, does an arrear student write the old paper or an equivalent new one?
 - Is there a maximum period (e.g. programme length + 3 years) after which arrears can no longer be written?
@@ -61,3 +63,8 @@ From the batch-2022 marks plan:
 - (seen in code 2026-12-23) The app does not carry internal marks: an arrear attempt reads internal marks of its own
   cycle only, so they must be entered again. The Exam Settings value "Attempts to carry internal marks" is not used
   anywhere in the server (SH-ARR-R6).
+- (seen 2026-12-24, app 5d09268) **A supplementary candidate can never get a result.** The internal mark is not
+  carried, and Internal Marks Processing lists semester cycles only, never a supplementary cycle, so the CIA cannot be
+  entered either. The result stays blank: Final Mark Review will not finalize it and Individual Mark Entry refuses
+  results not finalized. Seen on Divya Lakshmi (731222104004, CS7002, SUPPLEMENTARY JUN/JUL 2026): VAL 67, ESE 40,
+  CIA empty. She can therefore never clear the paper or graduate.

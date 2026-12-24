@@ -30,8 +30,9 @@ For each cycle, student and subject: a mark, AB, AS, or nothing yet; who saved i
   Blank"); an import is checked first and saves nothing if any row is wrong. Empty cells change nothing.
 - **EP-15-R5** [DRAFT] Changing an internal mark after the result was finalized un-finalizes that result, so it is
   checked again on Final Mark Review before publication.
-- **EP-15-R6** [DRAFT] An arrear student keeps the internal mark of their earlier attempt; they do not get a new one
-  (SH-ARR).
+- **EP-15-R6** [CONFIRMED 2026-12-24] An arrear student keeps the internal mark of their earlier attempt, carried
+  over automatically into the arrear cycle (including the supplementary exam); they do not get a new one and nobody
+  re-enters it (SH-ARR-R6).
 - **EP-15-R7** [DRAFT] Internal marks are frozen before the end-semester results are processed; later changes need the
   COE's approval and are logged.
 
@@ -47,7 +48,7 @@ For each cycle, student and subject: a mark, AB, AS, or nothing yet; who saved i
 - How is the CIA mark worked out (best two of three tests? tests + assignments + attendance?) and should the app
   compute it from Internal Test Attendance and test marks instead of taking one final mark?
 - What attendance percentage gives AS (75%? with condonation from 65%?), and is AS per subject or per semester?
-- Does an arrear student keep the old internal mark, or can they improve it (e.g. a new internal for a redo course)?
 
 ## Known app gaps
-- (none recorded yet)
+- (2026-12-24) Internal marks of an earlier attempt are not carried into the arrear cycle (EP-15-R6), and this screen
+  offers semester cycles only, so a supplementary candidate's CIA can neither be carried nor entered (see SH-ARR).
