@@ -23,18 +23,18 @@ One sitting per course, batch and group: cycle, course, batch, section (empty: a
 from the section and range when left empty).
 
 ## Rules
-- **EP-10-R1** [DRAFT] Every registered student of a practical course is covered by exactly one sitting of that
+- **EP-10-R1** [CONFIRMED 2026-12-24] Every registered student of a practical course is covered by exactly one sitting of that
   course. Two sittings of one course and batch may not overlap in section and register-number range.
-- **EP-10-R2** [DRAFT] The internal and the external examiner must be different people.
-- **EP-10-R3** [DRAFT] An examiner cannot be on two sittings in the same date and session; a venue (lab) cannot host
+- **EP-10-R2** [CONFIRMED 2026-12-24] The internal and the external examiner must be different people.
+- **EP-10-R3** [CONFIRMED 2026-12-24] An examiner cannot be on two sittings in the same date and session; a venue (lab) cannot host
   two sittings in the same date and session.
-- **EP-10-R4** [DRAFT] A sitting ends after it starts; the last register number of the range cannot come before the
+- **EP-10-R4** [CONFIRMED 2026-12-24] A sitting ends after it starts; the last register number of the range cannot come before the
   first.
-- **EP-10-R5** [DRAFT] Practical exams are held on working days, usually before the written exams begin, and never in a
+- **EP-10-R5** [CONFIRMED 2026-12-24] Practical exams are held on working days, usually before the written exams begin, and never in a
   session in which the same students have a written paper (EP-07).
 - **EP-10-R6** [DRAFT] Practical marks are entered by register number, not dummy number (Practical Mark Entry); arrear
   students sit the practical with the regular batch or in a separate sitting.
-- **EP-10-R7** [DRAFT] A sitting stays in its cycle; it cannot be moved to another one.
+- **EP-10-R7** [CONFIRMED 2026-12-24] A sitting stays in its cycle; it cannot be moved to another one.
 
 ## Real-time scenarios
 - **Lab of 30 systems, class of 62**: three sittings by register number range (1–30, 31–60, 61–62 with arrear
@@ -52,3 +52,9 @@ from the section and range when left empty).
 ## Known app gaps
 - EP-10-R5 is not checked by the app: a sitting can be put on a Sunday or holiday, or in a session in which its
   students have a written paper (seen 2026-12-23, from the dev code).
+- "Remove this sitting?" opens BEHIND the sitting dialog (the dialog is modal, the prompt is not), so it cannot be
+  answered; a user has to close the sitting with Esc first to reach it (seen 2026-12-24 on screen).
+- EP-10-R1: nothing checks that every registered student is in some sitting; only overlaps are refused (seen
+  2026-12-24 in the dev code).
+- EP-10-R5 confirmed 2026-12-24 and seen on screen: a sitting on a Sunday, on a holiday and in a written-paper session
+  of the same students are all saved.

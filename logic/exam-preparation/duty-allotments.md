@@ -22,17 +22,17 @@ One allotment per person, duty, date and session: cycle, duty, staff member, hal
 subject duties), quantity (for per-unit duties, e.g. scripts valued). A range of dates can be allotted at once.
 
 ## Rules
-- **EP-11-R1** [DRAFT] A person has at most one duty in a date and session.
-- **EP-11-R2** [DRAFT] Allotting a duty over a range of dates skips Sundays and full-day holidays; a range made only of
+- **EP-11-R1** [CONFIRMED 2026-12-24] A person has at most one duty in a date and session.
+- **EP-11-R2** [CONFIRMED 2026-12-24] Allotting a duty over a range of dates skips Sundays and full-day holidays; a range made only of
   those is refused.
-- **EP-11-R3** [DRAFT] A per-unit duty needs a quantity (at least 1). A per-day duty is paid the half-day rate for one
+- **EP-11-R3** [CONFIRMED 2026-12-24] A per-unit duty needs a quantity (at least 1). A per-day duty is paid the half-day rate for one
   session, the full-day rate when the same duty is done in both sessions of a day (twice the half-day rate when no
   full-day rate is set). DA follows the same half / full day rule.
-- **EP-11-R4** [DRAFT] A duty without a rate counts as zero in the claim and is listed as "missing rate", so accounts
+- **EP-11-R4** [CONFIRMED 2026-12-24] A duty without a rate counts as zero in the claim and is listed as "missing rate", so accounts
   never pay a guessed amount.
 - **EP-11-R5** [DRAFT] For each hall the screen shows how many students the seating plan puts in it and how many duties
   are already given, so the number of invigilators matches the hall strength.
-- **EP-11-R6** [DRAFT] A duty stays in its cycle. The claim statement lists, per person, each date, duty, hall,
+- **EP-11-R6** [CONFIRMED 2026-12-24] A duty stays in its cycle. The claim statement lists, per person, each date, duty, hall,
   subject, quantity, claim and allowance, with totals and a grand total.
 
 ## Real-time scenarios
@@ -48,4 +48,5 @@ subject duties), quantity (for per-unit duties, e.g. scripts valued). A range of
 - Who approves a claim before accounts pays it, and should approval be recorded here?
 
 ## Known app gaps
-- (none recorded yet)
+- EP-11-R1: a second duty for the same person in the same date and session is refused only within one exam cycle;
+  through another cycle it is saved (seen 2026-12-24 on screen).
