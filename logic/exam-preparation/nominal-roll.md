@@ -37,6 +37,8 @@ yet passed).
 - **EP-01-R6** [DRAFT] A student who has moved to another batch or branch since the roll was opened cannot be saved
   on it; the roll must be reloaded. Two people editing the same roll: the second save is refused, so nobody overwrites
   another's changes without knowing.
+- **EP-01-R7** [CONFIRMED 2026-12-24] The saved roll of a past exam stays viewable: every exam cycle that has a roll can
+  be chosen and its roll opened, however far the batch has moved on.
 
 ## Real-time scenarios
 - **A student fails one paper in semester 1**: in the semester 2 cycle they are on the roll with their semester 2
@@ -52,4 +54,6 @@ yet passed).
 - Can a student be kept off the roll for a cycle (detained for attendance shortage, fee not paid), and who decides?
 
 ## Known app gaps
-- (none recorded yet)
+- (2026-12-24) Past rolls cannot be opened (EP-01-R7): "For the exam held" offers only the batches' years and the current
+  cycle's year (2022 and 2025), so the saved 2023 and 2024 rolls (semesters 3 to 6) are out of reach. Seen on screen,
+  app main 5d09268.
