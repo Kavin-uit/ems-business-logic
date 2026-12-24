@@ -61,6 +61,8 @@ The records and their fields, in words.
 - **[DRAFT]**: written from the dev app, the automation or common college practice, not yet confirmed by the owner.
   Treat it as likely, not certain.
 - **[CONFIRMED yyyy-mm-dd]**: the owner confirmed it. This is the truth; automation is written from it.
+- **[FIXED yyyy-mm-dd]** (at the start of a Known app gaps entry): the devs fixed that bug on that date. The entry is
+  kept as history; the "App bugs found" page lists it under "Fixed", apart from the open bugs.
 
 Rule codes are stable (`EP-01-R3`): never renumber a rule, so other files and test names can refer to it. A rule that
 no longer applies is struck out with a note, not deleted.

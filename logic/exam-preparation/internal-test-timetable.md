@@ -44,5 +44,5 @@ For each cycle, test, batch and subject: the test date and session (FN / AN).
   branch?
 
 ## Known app gaps
-- (Resolved 2026-12-21) The screen used to look subjects up by the cycle's year instead of the batch year, so no
+- [FIXED 2026-12-21] The screen used to look subjects up by the cycle's year instead of the batch year, so no
   batch could timetable internal tests from semester 3 on. The devs fixed it; semesters 3–8 are not yet re-run.

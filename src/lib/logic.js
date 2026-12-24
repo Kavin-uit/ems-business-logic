@@ -47,8 +47,13 @@ export function sectionItems(text, heading) {
   return items.filter((i) => !/^\(none/i.test(i))
 }
 
-/** Every known app gap (bug found) and every open question, with the module each belongs to, in menu order. */
+/** A Known app gaps entry the devs have fixed starts with "[FIXED yyyy-mm-dd]". */
+export const FIXED = /^\[FIXED (\d{4}-\d{2}-\d{2})\]\s*/
+
+/** Every known app gap (bug found, open or fixed) and every open question, with the module each belongs to, in menu order. */
 export function findings(modules) {
   const of = (heading) => modules.flatMap((m) => sectionItems(m.text, heading).map((text) => ({ module: m, text })))
-  return { bugs: of('Known app gaps'), questions: of('Open questions for the owner') }
+  const gaps = of('Known app gaps')
+  const isFixed = (g) => FIXED.test(g.text)
+  return { bugs: gaps.filter((g) => !isFixed(g)), fixed: gaps.filter(isFixed), questions: of('Open questions for the owner') }
 }

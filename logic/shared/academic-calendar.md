@@ -61,7 +61,8 @@ Batch 2022, UG, 8 semesters (SH-CAL-R2):
 - A rejoin student who breaks for a year: do they join the next batch (and its regulation) or keep their own?
 
 ## Known app gaps
-- (2026-12-18) Internal Test Timetable looks subjects up by the cycle's year instead of the batch year, so from
-  semester 3 on no batch can timetable internal tests (reported; see SH-CAL-R2).
+- [FIXED 2026-12-21] (2026-12-18) Internal Test Timetable looked subjects up by the cycle's year instead of the batch
+  year, so from semester 3 on no batch could timetable internal tests (reported; see SH-CAL-R2). The devs fixed it:
+  it now uses the batch year.
 - The grade sheet's "passed on" text uses the academic year of the cycle ("Even semester 2025") although that exam was
   held in APR/MAY 2026; see the open question in SH-GRD.

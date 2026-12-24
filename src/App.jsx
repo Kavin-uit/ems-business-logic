@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Markdown } from './components/Markdown.jsx'
-import { allModules, findings, pathOf, readme } from './lib/logic.js'
+import { allModules, findings, FIXED, pathOf, readme } from './lib/logic.js'
 import { MENUS } from './modules.js'
 
 /** The page from the address: `#/<menu>/<module>`, or the overview when empty. */
@@ -117,7 +117,7 @@ function ModulePage({ module }) {
 }
 
 /** Every app bug found or every open question, grouped by menu and module, each linking to its module. */
-function FindingsPage({ items, kind }) {
+function FindingsPage({ items, kind, fixed = [] }) {
   const bugs = kind === 'bugs'
   const groups = MENUS.map((menu) => ({ menu, items: items.filter((i) => i.module.menu.key === menu.key) })).filter((g) => g.items.length > 0)
   return (
@@ -125,7 +125,7 @@ function FindingsPage({ items, kind }) {
       <h1 className="mb-1 text-2xl font-bold text-slate-900">{bugs ? 'App bugs found' : 'Open questions for the owner'}</h1>
       <p className="mb-5 text-sm text-slate-500">
         {bugs
-          ? `${items.length} places where the EMS app breaks or misses a rule, from every module's "Known app gaps". Report them to the dev team.`
+          ? `${items.length} places where the EMS app breaks or misses a rule, from every module's "Known app gaps". Report them to the dev team.${fixed.length ? ` ${fixed.length} fixed by the devs, listed at the end.` : ''}`
           : `${items.length} questions still to be answered by the owner, from every module's "Open questions". An answer becomes a CONFIRMED rule in that module.`}
       </p>
       {groups.map(({ menu, items: list }) => (
@@ -143,6 +143,24 @@ function FindingsPage({ items, kind }) {
           </ol>
         </section>
       ))}
+      {bugs && fixed.length > 0 && (
+        <section className="mb-6">
+          <h2 className="mb-2 text-[11px] font-bold uppercase tracking-wider text-emerald-700">Fixed by the devs ({fixed.length})</h2>
+          <ol className="space-y-2">
+            {fixed.map(({ module: m, text }, i) => (
+              <li key={`fixed-${m.key}-${i}`} className="rounded-lg border border-emerald-200 bg-emerald-50/50 p-3 text-slate-500">
+                <div className="mb-1 flex flex-wrap items-center gap-2">
+                  <span className="rounded bg-emerald-100 px-1.5 text-[11px] font-semibold text-emerald-800">Fixed {text.match(FIXED)[1]}</span>
+                  <a href={`#/${m.menu.key}/${m.key}`} className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-700 hover:underline">
+                    <span className="font-mono text-slate-400">{m.code}</span>{m.name}
+                  </a>
+                </div>
+                <div className="text-[13.5px]"><Markdown text={text.replace(FIXED, '')} /></div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
     </div>
   )
 }
@@ -216,7 +234,7 @@ export default function App() {
             ) : module ? (
               <ModulePage module={module} />
             ) : page ? (
-              <FindingsPage items={page === 'bugs' ? found.bugs : found.questions} kind={page} />
+              <FindingsPage items={page === 'bugs' ? found.bugs : found.questions} fixed={found.fixed} kind={page} />
             ) : (
               <Overview modules={modules} found={found} />
             )}
