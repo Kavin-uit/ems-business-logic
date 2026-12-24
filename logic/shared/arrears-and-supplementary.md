@@ -25,7 +25,7 @@ it is written again, what marks it carries, and how the supplementary exam after
   student redoes the course internals. (See open questions.)
 - **SH-ARR-R7** [DRAFT] A **question paper code belongs to one exam cycle**. An arrear written in a later cycle gets a
   new Q.P. code for that cycle, even when the subject is the same; a code already used in another cycle is refused.
-- **SH-ARR-R8** [DRAFT] Moderation is applied only to regular papers of the cycle; an arrear attempt is never moderated.
+- **SH-ARR-R8** [CONFIRMED 2026-12-24] Moderation is applied only to regular papers of the cycle; an arrear attempt is never moderated.
 - **SH-ARR-R9** [DRAFT] A **supplementary exam** is held after the final semester's results for students who still
   have arrears. Its roll holds arrears only, no regular papers. It belongs to the same academic half as the final
   semester (SH-CAL-R3). Students who passed everything are not on it.

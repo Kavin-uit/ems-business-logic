@@ -20,9 +20,9 @@ Changes to a student's internal mark (mark, AB, AS), end semester mark (mark, AB
 (present / absent per Q.P. code), each recorded in the audit history with the old and new value and who changed it.
 
 ## Rules
-- **RS-02-R1** [DRAFT] The student is found by register number, roll number or admission number, only among those on
+- **RS-02-R1** [CONFIRMED 2026-12-24] The student is found by register number, roll number or admission number, only among those on
   the cycle's nominal roll; an ambiguous number must be given as the register number.
-- **RS-02-R2** [DRAFT] Only subjects the student is registered for in the cycle can be changed.
+- **RS-02-R2** [CONFIRMED 2026-12-24] Only subjects the student is registered for in the cycle can be changed.
 - **RS-02-R3** [DRAFT] Only finalized results can be corrected here; a result not finalized yet is refused with
   "the result is not finalized yet. Finalize it on Final Mark Review (Update) first."
 - **RS-02-R4** [DRAFT] An internal mark cannot exceed the internal maximum and an end semester mark cannot exceed the
@@ -31,8 +31,8 @@ Changes to a student's internal mark (mark, AB, AS), end semester mark (mark, AB
   applies. Moderation marks stay with the result.
 - **RS-02-R6** [DRAFT] Attendance is kept per Q.P. code, so changing it changes it for every subject sharing that paper;
   a subject without a Q.P. code in the timetable has no attendance to change.
-- **RS-02-R7** [DRAFT] Every change is recorded with old value, new value, user and time. Nothing changes after
-  publication unless results are unpublished.
+- **RS-02-R7** [CONFIRMED 2026-12-24] Nothing changes after publication unless results are unpublished.
+- **RS-02-R7a** [DRAFT] Every change is recorded with old value, new value, user and time.
 
 ## Real-time scenarios
 - **Retotalling finds 10 marks missed**: the corrected ESE is typed here on the COE's order; the grade is recalculated.
@@ -42,8 +42,6 @@ Changes to a student's internal mark (mark, AB, AS), end semester mark (mark, AB
 - **A student absent for a written paper**: should get AB here — but see Known app gaps.
 
 ## Open questions for the owner
-- How should AB be recorded for an absentee in this college: from the attendance sheet automatically, here, or on Final
-  Mark Review?
 - Who authorises a single-mark change, and must the authority (letter number) be recorded?
 - Is revaluation (as opposed to retotalling) handled here, and may a revalued mark go down?
 - What happens to a WH result if the malpractice committee debars the student for further exams?
