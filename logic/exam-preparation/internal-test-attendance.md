@@ -44,4 +44,5 @@ For each cycle, test and subject: each student's Present / Absent, who entered i
 
 ## Known app gaps
 - The sheet lists every student of the branch and semester (no nominal roll is used), so an elective's sheet also
-  holds students who did not choose it (EP-12-R2; seen 2026-12-23 in the dev code, not yet seen on screen).
+  holds students who did not choose it (EP-12-R2; seen 2026-12-23 in the dev code, confirmed on screen 2026-12-24: the CS5004 sheet lists all 6 CSE
+  students though nobody registered for it).

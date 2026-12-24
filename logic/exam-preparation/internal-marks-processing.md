@@ -55,6 +55,7 @@ For each cycle, student and subject: a mark, AB, AS, or nothing yet; who saved i
 
 ## Known app gaps
 - (seen in code 2026-12-24, app 5d09268) Internal marks of a cycle whose results are **published** can still be typed,
-  imported and saved: nothing on this screen checks publication (EP-15-R7).
+  imported and saved: nothing on this screen checks publication (EP-15-R7). Confirmed on screen 2026-12-24: a
+  semester 2 mark was changed and saved after publication.
 - (2026-12-24) Internal marks of an earlier attempt are not carried into the arrear cycle (EP-15-R6), and this screen
   offers semester cycles only, so a supplementary candidate's CIA can neither be carried nor entered (see SH-ARR).
