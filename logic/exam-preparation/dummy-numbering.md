@@ -55,3 +55,6 @@ bundle reference number (B.R.No.).
   Mark Entry refuses results that are not finalized. The absentee is left with no result at all.
 - Labs, projects and viva are offered for numbering although their marks are entered by register number (Practical
   Mark Entry): to be confirmed by the owner.
+- (2026-12-26) The paper list shows "(+1)" after a subject, as if another subject shared the question paper. It is only
+  the same subject of a batch that is not writing it (see the known app gaps of EP-07); the student counts are right.
+  The printed sheet then names the subject code twice (dev code).

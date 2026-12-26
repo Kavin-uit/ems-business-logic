@@ -28,6 +28,10 @@ changes for the rest of the student's life in the college.
   number they were first given. (See open questions.)
 - **SH-REG-R8** [DRAFT] Lists for exams (nominal roll, attendance, seating, mark sheets, grade sheet lists) are shown
   in register-number order unless a screen says otherwise.
+- **SH-REG-R9** [CONFIRMED 2026-12-26] A lateral entry student's number carries the year of the batch they sit with, not
+  the year they joined (22 for one who joins batch 2022 in its second year), and its serial starts at 301.
+- **SH-REG-R10** [CONFIRMED 2026-12-26] A student who rejoins keeps the register number they had, also when they come back
+  into a junior batch: the year part then still shows the batch they were first in.
 
 ## Worked examples
 Institution code 7312, batch 2022, branch CSE code 104, ECE code 106.
@@ -48,7 +52,8 @@ Institution code 7312, batch 2022, branch CSE code 104, ECE code 106.
 ## Open questions for the owner
 - When a student transfers to another branch, do they keep their register number or get a new one in the new branch
   (with the Transfer range 701+)? The app gives a Transfer range, which suggests a new number.
-- For a lateral entry student, is the year part the batch they sit with (22) or the year they joined (23)?
+- When does anyone get a number from the Rejoin range (501–700, SH-REG-R4), if a student who rejoins keeps the old one
+  (SH-REG-R10)?
 - Is the Regular range limit of 200 per branch enough, and what happens when a branch has more than 200 students?
 - Must the name order follow the name as on the school certificate (initials first or last)?
 

@@ -56,4 +56,9 @@ yet passed).
 ## Known app gaps
 - (2026-12-24) Past rolls cannot be opened (EP-01-R7): "For the exam held" offers only the batches' years and the current
   cycle's year (2022 and 2025), so the saved 2023 and 2024 rolls (semesters 3 to 6) are out of reach. Seen on screen,
-  app main 5d09268.
+  app main 5d09268. With batches 2023 and 2024 in the college their years are on the list too, which hides the gap
+  without fixing it.
+- (2026-12-26) **The batch jumps to the newest one by itself.** When the major is chosen while the roll of a batch just
+  chosen is still loading, the screen drops that batch and shows the newest batch's roll. Seen with batch 2022 and then
+  ECE: batch 2023's ECE roll came up, ready for Auto and Save. It takes two batches and a quick choice, or a slow
+  network. App main 5d09268.

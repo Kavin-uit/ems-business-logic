@@ -50,3 +50,5 @@ For each cycle and Q.P. code: each registered student's Present / Absent, who en
   number, so no theory mark sheet holds them; Final Mark Review only finalizes results that have marks; Individual
   Mark Entry refuses results that are not finalized. Nothing turns this sheet's "absent" into AB.
 - Attendance can still be changed after dummy numbers are given; nothing re-numbers the paper (dev code, 2026-12-23).
+- (2026-12-26) The paper list shows "(+1)" after a subject, as if another subject shared the question paper. It is only
+  the same subject of a batch that is not writing it (see the known app gaps of EP-07); the student counts are right.

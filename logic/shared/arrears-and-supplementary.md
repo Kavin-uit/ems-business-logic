@@ -35,6 +35,11 @@ it is written again, what marks it carries, and how the supplementary exam after
   arrangements of the paper's earlier exam.
 - **SH-ARR-R11** [DRAFT] Clearing an arrear updates the grade sheet with the new grade (SH-GRD-R7) and makes the
   student "cleared with arrear" for classification (SH-GRD-R8).
+- **SH-ARR-R12** [CONFIRMED 2026-12-26] When a senior's arrear is a regular paper of a junior batch in the same exam,
+  the senior writes it together with the juniors, on the same question paper: one Q.P. code, one date and session. The
+  mark and the result still belong to the senior's own batch (SH-CAL-R13).
+- **SH-ARR-R12a** [DRAFT] Such a paper has one attendance sheet and one run of dummy numbers, with the students of every
+  batch on it.
 
 ## Worked examples
 From the batch-2022 marks plan:
@@ -47,12 +52,22 @@ From the batch-2022 marks plan:
 | Gayathri Devi (ECE) | EC5001 | Sem 5 fail → Sem 6 fail → Sem 7 pass | stays on every roll until passed |
 | Divya Lakshmi (CSE) | CS7002 | Sem 7 fail → Sem 8 fail → Supplementary JUN/JUL 2026 pass | only candidate of the supplementary exam |
 
+When several batches study together (SH-ARR-R12):
+
+| Student | Subject | Attempts (batch's own semester) | Cleared with |
+| --- | --- | --- | --- |
+| Bharath Kumar (batch 2022, CSE) | CS2002 | Sem 2 fail → Sem 3 fail → Sem 4 pass | batch 2023, for whom it is a semester 2 paper |
+| Balaji Krishnan (batch 2023, ECE) | EC1002 | Sem 1 fail → Sem 2 fail → Sem 3 pass | batch 2024, semester 1 |
+| Gokul Nath (batch 2024, CSE) | CS1002 | Sem 1 fail → Sem 2 fail → Sem 3 pass | batch 2025, semester 1 |
+
 - Q.P. codes for one subject: QPCS1003 in semester 1's exam, a new code (e.g. QPCS1003A2) when written as an arrear
   in semester 2's exam, another (QPCS7002S) in the supplementary exam.
 - Divya Lakshmi cannot get a printable consolidated grade sheet after semester 8 (one subject not cleared); after the
   supplementary result is published she can.
 
 ## Open questions for the owner
+- Does a paper that seniors and juniors write together have one attendance sheet and one run of dummy numbers for
+  everybody (SH-ARR-R12a)? (The app does so; suggested: yes.)
 - For how many attempts is the internal mark carried (Anna University: until passed)? Is there an "improvement of
   internals" option?
 - Who may sit a supplementary exam: only final-semester students, or any student with arrears? How many arrears at most?

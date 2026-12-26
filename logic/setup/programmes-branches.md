@@ -43,6 +43,8 @@ terms, and the regulation that batch follows.
   renaming the display name is allowed, renumbering is not.
 
 ## Real-time scenarios
+- **A new batch every year** (SH-CAL-R10): each summer the COE office opens the next batch from the details of the one
+  before and brings its categories and branches over; the older batches keep their own details.
 - **A new branch (AI & DS) opens for batch 2025**: it is added under Engineering with details from 2025; batches 2022
   to 2024 do not see it.
 - **The university announces Regulation 2025**: the 2025 batch's records are brought down under the new regulation; the
@@ -56,9 +58,12 @@ terms, and the regulation that batch follows.
   college's whole life?
 - If fees are set both on the branch and on each subject (SU-02 requires exam and arrear fee per subject), which one
   wins on the exam application form?
-- Should a lateral-entry intake (direct semester 3) be a separate batch, or the same batch with a different semester
-  admitted?
+- Should the app refuse to delete a batch's details of a level, category or branch while that batch has students or
+  subjects, even when the record also exists for other batches (SU-01-R9)? (Suggested: yes, refuse.)
 
 ## Known app gaps
+- (seen in the dev code 2026-12-24, not tried on screen) Once a level, category or branch has details for more than one
+  batch, Delete removes the batch on screen from it, and from everything under it, without checking whether that batch
+  has students or subjects (SU-01-R9). Only a record that exists for that batch alone is checked.
 - (2026-12-16) A refused save (for example a missing code) shows no message beside the field: the screen never passes
   the field errors to the form. The automation only checks "still editing, nothing saved" until fixed.

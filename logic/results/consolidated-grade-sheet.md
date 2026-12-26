@@ -35,6 +35,8 @@ copies), date printed, who printed it. The sheet itself is built from published 
 - **RS-03-R6** [DRAFT] Serial numbers are unique; left empty, the next serial is used.
 - **RS-03-R7** [DRAFT] The sheet shows the student's register number, UMIS number, date of birth, branch, regulation,
   photo, medium of instruction and the last exam they appeared in.
+- **RS-03-R8** [CONFIRMED 2026-12-26] The CGPA of a lateral entry student counts semesters 3 to 8 only: they have no
+  courses, and so no credits, of semesters 1 and 2.
 
 ## Real-time scenarios
 - **Student cleared an arrear in the supplementary exam**: the course shows the supplementary exam as month of passing;
@@ -51,6 +53,8 @@ copies), date printed, who printed it. The sheet itself is built from published 
 - Does "first attempt" count a course failed only because of absence with a medical reason?
 - Can an original be cancelled (for example after a correction), and how is that recorded?
 - Is the sheet also issued semester-wise (semester grade sheets), or only consolidated?
+- May the sheet be printed before the final semester? RS-03-R4 asks only that every registered course is cleared, so the
+  app offers Print for a second-year student without arrears. (Suggested: no, only after the last semester.)
 
 ## Known app gaps
 - (2026-12-23) The final classification scheme's "for rejoin categories" column is not used when classifying.

@@ -32,7 +32,10 @@ branch, mode of admission (Transfer / Rejoin) and semester admitted.
 - **SU-09-R6** [DRAFT] Results earned before the move stay with the student. Subjects of the old branch that have an
   equivalent in the new one are carried; others become courses to clear (equivalence, see open questions).
 - **SU-09-R7** [DRAFT] A rejoined student is classified under the rejoin column at graduation (SU-06-R5).
-- **SU-09-R8** [DRAFT] The register number normally stays the same after a move (SH-REG).
+- **SU-09-R8** [DRAFT] The register number normally stays the same after a move (SH-REG). For a rejoin this is
+  confirmed (SH-REG-R10).
+- **SU-09-R9** [CONFIRMED 2026-12-24] A student who comes back after a year's break rejoins with the junior batch, in the
+  semester that batch is starting (SH-CAL-R12).
 
 ## Real-time scenarios
 - **Branch change after year 1 (ECE → CSE) on merit**: Transfer, semester 3, same batch; ECE semester 1–2 results stay.
@@ -40,9 +43,12 @@ branch, mode of admission (Transfer / Rejoin) and semester admitted.
   semester 5, so they sit semester 5 with the juniors.
 - **Batch 2022 test case**: Meena Kumari (22CSE006) moves CSE → ECE → CSE and rejoins after a break, all in semester 7
   (references E2E-TR-001, E2E-TR-002, E2E-RJ-001).
+- **Batch 2023 test case**: Manoj Prabhu (23CSE005) goes on a break after semester 2, stays away for the 2024 academic
+  year, and rejoins in July 2025 with batch 2024, which is starting semester 3 (reference E2E-RJ-23CSE005).
 
 ## Open questions for the owner
-- Should the register number change when a student moves branch or batch, since it embeds both?
+- Should the register number change when a student moves to another branch, since it holds the branch code? (After a
+  rejoin it stays: SH-REG-R10.)
 - How are subjects matched when a rejoiner's new batch follows a different regulation (credit transfer / equivalence)?
 - Should a rejoin be refused when the student has been away longer than the university allows?
 

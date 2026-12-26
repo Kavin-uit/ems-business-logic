@@ -31,12 +31,13 @@ Generation settings: days between papers, seats per session, and the "day order"
   the same day. Two arrears on one day (FN and AN) are allowed.
 - **EP-07-R6** [DRAFT] At least the chosen number of free days (0–7) between two regular papers of a student; at most
   the chosen number of students in one session (hall capacity).
-- **EP-07-R7** [DRAFT] Day order: each batch writes its first regular paper on its own exam day, then every Nth exam
-  day (four batches on days 1–4: each batch writes every fourth exam day). A class writes its papers in syllabus
-  (serial) order.
+- **EP-07-R7** [DRAFT] Day order: each batch writes its first regular paper on a chosen exam day, then every Nth exam
+  day. A class writes its papers in syllabus (serial) order.
 - **EP-07-R8** [DRAFT] Generating again never moves a paper already dated unless "schedule again" is chosen; papers
   that cannot be placed are reported, never forced. A date needs a Q.P. code first.
 - **EP-07-R9** [DRAFT] Once attendance or dummy numbers exist for a paper, its code (and so its slot) is frozen.
+- **EP-07-R10** [CONFIRMED 2026-12-26] Two batches share an exam day, each writing its own papers, and the pairs take
+  turns: with four batches in the exam, 2022 and 2024 write on one exam day, 2023 and 2025 on the next.
 
 ## Real-time scenarios
 - **Government declares a holiday on an exam day**: the papers of that day are moved to the next free working day
@@ -53,4 +54,8 @@ Generation settings: days between papers, seats per session, and the "day order"
   paper?
 
 ## Known app gaps
-- (none recorded yet)
+- (2026-12-26) **Papers of a batch that is not writing them get onto the timetable.** The app takes the exam's year for a
+  batch year: in NOV/DEC 2023 it counts every odd-semester subject of batch 2023 as offered, so that batch's semester 3
+  papers get the Q.P. code and the date of batch 2022's, although batch 2023 is in semester 1 (SH-CAL-R2). The screen
+  hides them, but the exported Excel lists them as extra lines with 0 students: 11 of its 33 lines for NOV/DEC 2023, 12
+  of 38 for APR/MAY 2024. App main 5d09268.

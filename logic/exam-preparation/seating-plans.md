@@ -37,6 +37,8 @@ seat number, and whether the plan is locked.
   log). Plans are locked once printed and given to the halls.
 - **EP-09-R7** [DRAFT] Attendance sheets (EP-12, EP-13) and duty allotments (EP-11) read the hall and seat from the
   saved plan.
+- **EP-09-R8** [CONFIRMED 2026-12-26] Students of different batches may sit in the same hall in one session.
+- **EP-09-R8a** [DRAFT] They may share a bench as well: they write different papers, which is what the pattern asks for.
 
 ## Real-time scenarios
 - **A hall's fan / lights fail on the exam morning**: the plan is unlocked, the hall removed, students re-seated in a
@@ -48,6 +50,7 @@ seat number, and whether the plan is locked.
 - **Differently-abled student needs a ground-floor hall or scribe**: seated separately by hand (see questions).
 
 ## Open questions for the owner
+- May students of different years share a bench, not only a hall (EP-09-R8a)? (Suggested: yes.)
 - Which pattern does the college use by default, and must the plan mix departments (branch arrangement)?
 - How are students with a scribe or extra time seated: a separate hall, and is that recorded anywhere?
 - Is the plan shown to students before the exam (notice board) or only at the hall door?

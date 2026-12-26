@@ -32,6 +32,16 @@ is counted, so every module agrees on "who writes what, when".
   admitted semester, never on earlier ones.
 - **SH-CAL-R9** [DRAFT] A transfer or rejoin is a real-time event: it is recorded when the batch actually reaches that
   semester, not in advance, because recording it changes the student's admitted semester (SH-CAL-R8).
+- **SH-CAL-R10** [CONFIRMED 2026-12-24] Several batches study at the same time. A new batch joins semester 1 every year
+  while the older ones move up, so from the fourth year on all four years are in class together. They write each
+  end-semester exam together, every batch in its own semester (SH-CAL-R2).
+- **SH-CAL-R11** [CONFIRMED 2026-12-24] A lateral entry student belongs to the batch they sit with, not to the year they
+  joined: one who joins the second year in 2023 is in batch 2022, from its semester 3 on.
+- **SH-CAL-R12** [CONFIRMED 2026-12-24] A student who rejoins after a year's break joins the junior batch, the one that
+  is now starting the semester they left, and studies with it from then on.
+- **SH-CAL-R13** [CONFIRMED 2026-12-26] Each batch keeps its own results and grade sheets, although all of them write
+  the same exam. Results are published for the whole cycle at once, every batch together (SU-14).
+- **SH-CAL-R13a** [DRAFT] Arrears and pass percentages are counted for each batch on its own too.
 
 ## Worked examples
 Batch 2022, UG, 8 semesters (SH-CAL-R2):
@@ -49,16 +59,30 @@ Batch 2022, UG, 8 semesters (SH-CAL-R2):
 | (supplementary) | 2025 Even, Supplementary | JUN/JUL 2026 | still semester 8; arrears only |
 | 9 (none) | 2026 Odd | NOV/DEC 2026 | past semester 8: no regular papers |
 
-- A lateral-entry student of batch 2022 (admitted to semester 3) is first on the roll of the 2023 Odd cycle.
+Four batches in the same exams (SH-CAL-R10):
+
+| Exam held | Batch 2022 | Batch 2023 | Batch 2024 | Batch 2025 |
+| --- | --- | --- | --- | --- |
+| NOV/DEC 2022 | 1 | | | |
+| APR/MAY 2023 | 2 | | | |
+| NOV/DEC 2023 | 3 | 1 | | |
+| APR/MAY 2024 | 4 | 2 | | |
+| NOV/DEC 2024 | 5 | 3 | 1 | |
+| APR/MAY 2025 | 6 | 4 | 2 | |
+| NOV/DEC 2025 | 7 | 5 | 3 | 1 |
+| APR/MAY 2026 | 8, graduates | 6 | 4 | 2 |
+
+- A lateral-entry student of batch 2022 (admitted to semester 3) is first on the roll of the 2023 Odd cycle. Test case:
+  Vasanth Kumar (22CSE007) joins in August 2023, when batch 2023 is admitted.
+- Manoj Prabhu (23CSE005) passes semesters 1 and 2 with batch 2023, is away for the 2024 academic year, and rejoins in
+  July 2025 with batch 2024, which is then starting semester 3 (SH-CAL-R12). He is on no roll of the 2024 cycles.
 - Meena Kumari (CSE) is transferred CSE → ECE → CSE and rejoined at semester 7 (July–August 2025). She is on every
   roll of semesters 1 to 6 as a regular student; the moves are recorded only when the batch reaches semester 7.
 
 ## Open questions for the owner
-- Is a lateral entry student's batch the year they joined semester 3 (e.g. 2023) or the batch they sit with (2022)?
-  Register numbers and reports depend on it.
 - Can two cycles be "current" at once (for example a supplementary exam running while the next semester has begun)?
 - Is a cycle's name (e.g. "END SEMESTER NOV/DEC 2022") free text, or must it follow a fixed pattern from year and half?
-- A rejoin student who breaks for a year: do they join the next batch (and its regulation) or keep their own?
+- Are arrears and pass percentages counted for each batch on its own (SH-CAL-R13a)? (Suggested: yes.)
 
 ## Known app gaps
 - [FIXED 2026-12-21] (2026-12-18) Internal Test Timetable looked subjects up by the cycle's year instead of the batch

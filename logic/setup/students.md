@@ -43,6 +43,9 @@ Break, Discontinued) with the semester it applies from, NCRF eligibility, photo 
   with Full access to Students.
 - **SU-03-R9** [DRAFT] A "regular" student is one admitted in semester 1 by Regular mode; Transfer, Rejoin and Lateral
   students are counted as non-regular in strength reports (RP-01).
+- **SU-03-R10** [CONFIRMED 2026-12-24] A lateral entry student is entered in the batch they sit with, semester admitted 3:
+  one who joins the second year in 2023 goes into batch 2022 (SH-CAL-R11), and gets a register number of that batch
+  (SH-REG-R9).
 
 ## Real-time scenarios
 - **Name correction after semester 2 (spelling as per the 10th certificate)**: the name is corrected here; every future

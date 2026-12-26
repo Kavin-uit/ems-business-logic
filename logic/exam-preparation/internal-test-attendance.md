@@ -46,3 +46,8 @@ For each cycle, test and subject: each student's Present / Absent, who entered i
 - The sheet lists every student of the branch and semester (no nominal roll is used), so an elective's sheet also
   holds students who did not choose it (EP-12-R2; seen 2026-12-23 in the dev code, confirmed on screen 2026-12-24: the CS5004 sheet lists all 6 CSE
   students though nobody registered for it).
+- (2026-12-26, app main 5d09268) **A past sheet shows the class as it is today, not who wrote the test** (EP-12-R2).
+  After the four-year run, 66 of the 404 saved sheets show other students: Vasanth Kumar, who joined in semester 3, is on
+  semester 1's sheets as present; Manoj Prabhu, now with batch 2024, is missing from batch 2023's sheets and shown as
+  present on batch 2024's. The attendance saved at the time is still stored, but Save would replace it with what the
+  sheet shows (dev code).

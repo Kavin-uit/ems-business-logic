@@ -41,7 +41,6 @@ Each entry shows where it is used (e.g. "12 students, 40 subjects").
 ## Open questions for the owner
 - Should a department be renamed in place (e.g. "IT" to "Information Technology") and the new name carried to every
   record, or added as a new entry?
-- Should lateral-entry students form their own batch entry, or belong to the batch of the class they join?
 
 ## Known app gaps
 - (none recorded yet). To check: the automation notes say departments and boards added through "+" on Staff or
