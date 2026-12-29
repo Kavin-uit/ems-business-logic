@@ -46,6 +46,7 @@ Break, Discontinued) with the semester it applies from, NCRF eligibility, photo 
 - **SU-03-R10** [CONFIRMED 2026-12-24] A lateral entry student is entered in the batch they sit with, semester admitted 3:
   one who joins the second year in 2023 goes into batch 2022 (SH-CAL-R11), and gets a register number of that batch
   (SH-REG-R9).
+- **SU-03-R11** [CONFIRMED 2026-12-26] Each department admits 100 students in every batch.
 
 ## Real-time scenarios
 - **Name correction after semester 2 (spelling as per the 10th certificate)**: the name is corrected here; every future
@@ -57,6 +58,8 @@ Break, Discontinued) with the semester it applies from, NCRF eligibility, photo 
 - **Lateral entry from a diploma**: mode Lateral, semester admitted 3, NCRF eligibility Diploma.
 
 ## Open questions for the owner
+- Are the 100 students of a department split into two sections of 50, and how are they put into sections? (The
+  automation data uses sections A and B of 50.)
 - When register numbers are generated after a late admission, should the latecomer take the next free number, or must
   numbers stay in strict name order (renumbering others)? Renumbering after hall tickets are issued seems unsafe.
 - Is "regular student" decided by the mode of admission alone, or by "admitted in semester 1 and never moved"?
