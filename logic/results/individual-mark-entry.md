@@ -42,9 +42,9 @@ Changes to a student's internal mark (mark, AB, AS), end semester mark (mark, AB
 - **A student absent for a written paper**: should get AB here — but see Known app gaps.
 
 ## Open questions for the owner
-- Who authorises a single-mark change, and must the authority (letter number) be recorded?
-- Is revaluation (as opposed to retotalling) handled here, and may a revalued mark go down?
-- What happens to a WH result if the malpractice committee debars the student for further exams?
+- **RS-02-Q1** Who authorises a single-mark change, and must the authority (letter number) be recorded?
+- **RS-02-Q2** Is revaluation (as opposed to retotalling) handled here, and may a revalued mark go down?
+- **RS-02-Q3** What happens to a WH result if the malpractice committee debars the student for further exams?
 
 ## Known app gaps
 - (2026-12-23) An exam absentee has no dummy number, so no theory sheet and no VAL; Final Mark Review will not finalize

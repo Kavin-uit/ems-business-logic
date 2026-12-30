@@ -59,10 +59,10 @@ question, or AB / WH.
 - **A student absent for the exam**: has no dummy number, so no row here at all (see RS-04 Known app gaps).
 
 ## Open questions for the owner
-- Are all theory papers really set and valued out of 100 and converted to 60, or are some valued directly out of 60?
-- Is a second valuation (or chief examiner review of a sample) needed before upload, and should the app record it?
-- Revaluation / retotalling on a student's request: who handles it and does it come back through this screen?
-- How many scripts per bundle does the college really use (30 is the app's limit)?
+- **RS-05-Q1** Are all theory papers really set and valued out of 100 and converted to 60, or are some valued directly out of 60?
+- **RS-05-Q2** Is a second valuation (or chief examiner review of a sample) needed before upload, and should the app record it?
+- **RS-05-Q3** Revaluation / retotalling on a student's request: who handles it and does it come back through this screen?
+- **RS-05-Q4** How many scripts per bundle does the college really use (30 is the app's limit)?
 
 ## Known app gaps
 - (2026-12-23) An exam absentee has no dummy number, so AB can never be recorded for them here (see RS-04, RS-02).

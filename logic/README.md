@@ -49,7 +49,8 @@ The records and their fields, in words.
   and what should happen in each.
 
 ## Open questions for the owner
-- Doubts that only the owner can settle. Once answered, the answer becomes a rule above marked CONFIRMED, and the
+- **<CODE>-Q1** Doubts that only the owner can settle, each with a code of its own and an entry in
+  `../questions/questions.js` (the page "Questions for the college" asks it as multiple choice). Once answered, the answer becomes a rule above marked CONFIRMED, and the
   question is removed.
 
 ## Known app gaps
@@ -70,5 +71,6 @@ no longer applies is struck out with a note, not deleted.
 ## How to change a rule
 
 1. Edit the module's `.md` file (plain text; the viewer app shows it as soon as it is saved).
-2. When the owner answers a question, move it from **Open questions** to **Rules** as `[CONFIRMED <date>]`.
+2. When the owner answers a question (here or on the page "Questions for the college"), move it from **Open questions** to
+   **Rules** as `[CONFIRMED <date>]`, and give the question its `rule` in `questions/questions.js`.
 3. Shared rules (used by several modules) go in `shared/`; module files refer to them by code (e.g. `SH-CAL-R1`).

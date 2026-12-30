@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Markdown } from './components/Markdown.jsx'
+import { Questionnaire } from './components/Questionnaire.jsx'
+import { QUESTIONS } from '../questions/questions.js'
+import { isAnswered, useAnswers } from './lib/answers.js'
 import { allModules, findings, FIXED, pathOf, readme } from './lib/logic.js'
 import { MENUS } from './modules.js'
 
@@ -26,7 +29,7 @@ function Counts({ counts, missing }) {
   )
 }
 
-function Sidebar({ modules, current, found }) {
+function Sidebar({ modules, current, found, unanswered }) {
   const link = (href, active) => `flex items-center justify-between gap-2 rounded px-2 py-1 font-semibold ${active ? 'bg-indigo-600 text-white' : 'text-slate-700 hover:bg-slate-100'}`
   return (
     <nav className="flex flex-col gap-4 p-3 text-[13.5px]">
@@ -37,8 +40,8 @@ function Sidebar({ modules, current, found }) {
           {current !== 'bugs' && <span className="rounded bg-rose-100 px-1.5 text-[11px] text-rose-800 tabular-nums">{found.bugs.length}</span>}
         </a>
         <a href="#/questions" className={link('#/questions', current === 'questions')}>
-          Open questions
-          {current !== 'questions' && <span className="rounded bg-sky-100 px-1.5 text-[11px] text-sky-800 tabular-nums">{found.questions.length}</span>}
+          Questions for the college
+          {current !== 'questions' && <span className="rounded bg-sky-100 px-1.5 text-[11px] text-sky-800 tabular-nums" title="Not answered yet">{unanswered}</span>}
         </a>
       </div>
       {MENUS.map((menu) => (
@@ -63,7 +66,7 @@ function Sidebar({ modules, current, found }) {
   )
 }
 
-function Overview({ modules, found }) {
+function Overview({ modules, found, unanswered }) {
   const total = modules.reduce((t, m) => ({ draft: t.draft + m.counts.draft, confirmed: t.confirmed + m.counts.confirmed, questions: t.questions + m.counts.questions }), { draft: 0, confirmed: 0, questions: 0 })
   const missing = modules.filter((m) => m.text === null).length
   return (
@@ -72,7 +75,7 @@ function Overview({ modules, found }) {
         {[
           ['Confirmed rules', total.confirmed, 'text-emerald-700', null],
           ['Draft rules', total.draft, 'text-amber-700', null],
-          ['Open questions', found.questions.length, 'text-sky-700', '#/questions'],
+          ['Questions to answer', unanswered, 'text-sky-700', '#/questions'],
           ['App bugs found', found.bugs.length, 'text-rose-700', '#/bugs'],
           ['Modules not written', missing, 'text-slate-700', null],
         ].map(([label, n, tone, href]) => {
@@ -116,24 +119,21 @@ function ModulePage({ module }) {
   )
 }
 
-/** Every app bug found or every open question, grouped by menu and module, each linking to its module. */
-function FindingsPage({ items, kind, fixed = [] }) {
-  const bugs = kind === 'bugs'
+/** Every app bug found, grouped by menu and module, each linking to its module. */
+function BugsPage({ items, fixed }) {
   const groups = MENUS.map((menu) => ({ menu, items: items.filter((i) => i.module.menu.key === menu.key) })).filter((g) => g.items.length > 0)
   return (
     <div>
-      <h1 className="mb-1 text-2xl font-bold text-slate-900">{bugs ? 'App bugs found' : 'Open questions for the owner'}</h1>
+      <h1 className="mb-1 text-2xl font-bold text-slate-900">App bugs found</h1>
       <p className="mb-5 text-sm text-slate-500">
-        {bugs
-          ? `${items.length} places where the EMS app breaks or misses a rule, from every module's "Known app gaps". Report them to the dev team.${fixed.length ? ` ${fixed.length} fixed by the devs, listed at the end.` : ''}`
-          : `${items.length} questions still to be answered by the owner, from every module's "Open questions". An answer becomes a CONFIRMED rule in that module.`}
+        {`${items.length} places where the EMS app breaks or misses a rule, from every module's "Known app gaps". Report them to the dev team.${fixed.length ? ` ${fixed.length} fixed by the devs, listed at the end.` : ''}`}
       </p>
       {groups.map(({ menu, items: list }) => (
         <section key={menu.key} className="mb-6">
           <h2 className="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-500">{menu.name}</h2>
           <ol className="space-y-2">
             {list.map(({ module: m, text }, i) => (
-              <li key={`${m.key}-${i}`} className={`rounded-lg border bg-white p-3 ${bugs ? 'border-rose-200' : 'border-sky-200'}`}>
+              <li key={`${m.key}-${i}`} className="rounded-lg border border-rose-200 bg-white p-3">
                 <a href={`#/${m.menu.key}/${m.key}`} className="mb-1 inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-700 hover:underline">
                   <span className="font-mono text-slate-400">{m.code}</span>{m.name}
                 </a>
@@ -143,7 +143,7 @@ function FindingsPage({ items, kind, fixed = [] }) {
           </ol>
         </section>
       ))}
-      {bugs && fixed.length > 0 && (
+      {fixed.length > 0 && (
         <section className="mb-6">
           <h2 className="mb-2 text-[11px] font-bold uppercase tracking-wider text-emerald-700">Fixed by the devs ({fixed.length})</h2>
           <ol className="space-y-2">
@@ -197,6 +197,8 @@ function SearchResults({ results, query }) {
 export default function App() {
   const route = useRoute()
   const [query, setQuery] = useState('')
+  const { answers, save, kept } = useAnswers()
+  const unanswered = QUESTIONS.filter((q) => !q.rule && !isAnswered(answers?.[q.id])).length
   const modules = useMemo(() => allModules(), [])
   const found = useMemo(() => findings(modules), [modules])
   const page = route.length === 1 && (route[0] === 'bugs' || route[0] === 'questions') ? route[0] : null
@@ -205,7 +207,7 @@ export default function App() {
   const results = useMemo(() => (query.trim() ? search(modules, query) : null), [modules, query])
 
   useEffect(() => {
-    const titles = { bugs: 'App bugs found', questions: 'Open questions' }
+    const titles = { bugs: 'App bugs found', questions: 'Questions for the college' }
     document.title = module ? `${module.code} ${module.name} · EMS business logic` : page ? `${titles[page]} · EMS business logic` : 'EMS business logic'
     window.scrollTo(0, 0)
   }, [module, page])
@@ -225,7 +227,7 @@ export default function App() {
       </header>
       <div className="flex min-h-0 flex-1">
         <aside className="w-80 shrink-0 overflow-y-auto border-r border-slate-200 bg-white">
-          <Sidebar modules={modules} current={current} found={found} />
+          <Sidebar modules={modules} current={current} found={found} unanswered={unanswered} />
         </aside>
         <main className="min-w-0 flex-1 overflow-y-auto">
           <div className="mx-auto max-w-4xl px-8 py-6">
@@ -233,10 +235,12 @@ export default function App() {
               <SearchResults results={results} query={query} />
             ) : module ? (
               <ModulePage module={module} />
-            ) : page ? (
-              <FindingsPage items={page === 'bugs' ? found.bugs : found.questions} fixed={found.fixed} kind={page} />
+            ) : page === 'bugs' ? (
+              <BugsPage items={found.bugs} fixed={found.fixed} />
+            ) : page === 'questions' ? (
+              <Questionnaire answers={answers} onSave={save} kept={kept} />
             ) : (
-              <Overview modules={modules} found={found} />
+              <Overview modules={modules} found={found} unanswered={unanswered} />
             )}
           </div>
         </main>

@@ -47,10 +47,10 @@ branch, mode of admission (Transfer / Rejoin) and semester admitted.
   year, and rejoins in July 2025 with batch 2024, which is starting semester 3 (reference E2E-RJ-23CSE005).
 
 ## Open questions for the owner
-- Should the register number change when a student moves to another branch, since it holds the branch code? (After a
+- **SU-09-Q1** Should the register number change when a student moves to another branch, since it holds the branch code? (After a
   rejoin it stays: SH-REG-R10.)
-- How are subjects matched when a rejoiner's new batch follows a different regulation (credit transfer / equivalence)?
-- Should a rejoin be refused when the student has been away longer than the university allows?
+- **SU-09-Q2** How are subjects matched when a rejoiner's new batch follows a different regulation (credit transfer / equivalence)?
+- **SU-09-Q3** Should a rejoin be refused when the student has been away longer than the university allows?
 
 ## Known app gaps
 - (none recorded yet)

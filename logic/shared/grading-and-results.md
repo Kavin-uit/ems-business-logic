@@ -54,10 +54,10 @@ Theory: CIA 40 (min 20), ESE 60 (min 30), total 100 (min 50).
   First Class; with an arrear → Second Class. CGPA 5.50 → Pass either way.
 
 ## Open questions for the owner
-- Does a pass obtained through moderation count as "first attempt" for First Class with Distinction? (The app says yes.)
-- Is distinction also limited to completing the programme within the normal 4 years, as in Anna University rules?
-- Should the grade of a cleared arrear be capped (some universities cap it), or is it the grade earned?
-- Should the "passed on" month be the month the exam was held (APR/MAY 2026) rather than the academic half
+- **SH-GRD-Q1** Does a pass obtained through moderation count as "first attempt" for First Class with Distinction? (The app says yes.)
+- **SH-GRD-Q2** Is distinction also limited to completing the programme within the normal 4 years, as in Anna University rules?
+- **SH-GRD-Q3** Should the grade of a cleared arrear be capped (some universities cap it), or is it the grade earned?
+- **SH-GRD-Q4** Should the "passed on" month be the month the exam was held (APR/MAY 2026) rather than the academic half
   ("Even semester 2025")?
 
 ## Known app gaps

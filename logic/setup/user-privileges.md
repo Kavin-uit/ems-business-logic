@@ -47,9 +47,9 @@ Each module is either **levelled** (No access / Read / Full) or a **switch** (Al
 - **A guest faculty for one semester**: account with an expiry date at the semester's end.
 
 ## Open questions for the owner
-- Which modules should each seeded role get by default (e.g. should Exam Office Staff ever have Full on Students)?
-- Should every change of privileges be approved by a second person (maker-checker)?
-- After a lock-out (5 wrong passwords), who unlocks the account and after how long?
+- **SU-16-Q1** Which modules should each seeded role get by default (e.g. should Exam Office Staff ever have Full on Students)?
+- **SU-16-Q2** Should every change of privileges be approved by a second person (maker-checker)?
+- **SU-16-Q3** After a lock-out (5 wrong passwords), who unlocks the account and after how long?
 
 ## Known app gaps
 - (reported) The "Must change password" flag appears not to be enforced: the person can carry on without changing it

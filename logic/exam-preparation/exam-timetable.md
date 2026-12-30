@@ -48,9 +48,9 @@ Generation settings: days between papers, seats per session, and the "day order"
 - **Common mathematics paper for CSE and ECE**: one Q.P. code, one date, both departments.
 
 ## Open questions for the owner
-- Is "regular in FN, arrear in AN" the college's fixed rule, or only a preference?
-- What exam session times does the college use (FN 9:30–12:30, AN 1:30–4:30?) and do they ever change for a paper?
-- Should a theory-cum-practical subject's practical part be scheduled separately (EP-10) in addition to its written
+- **EP-07-Q1** Is "regular in FN, arrear in AN" the college's fixed rule, or only a preference?
+- **EP-07-Q2** What exam session times does the college use (FN 9:30–12:30, AN 1:30–4:30?) and do they ever change for a paper?
+- **EP-07-Q3** Should a theory-cum-practical subject's practical part be scheduled separately (EP-10) in addition to its written
   paper?
 
 ## Known app gaps

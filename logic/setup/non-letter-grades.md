@@ -34,8 +34,8 @@ flags: **Pass** and **Re-appear**. A class with neither flag is a plain fail.
 - **The university renames a class**: the description is corrected here; the change shows on all future prints.
 
 ## Open questions for the owner
-- Is a "Failed" class (neither pass nor re-appear) ever used in practice, or does every non-pass mean re-appear?
-- Do non-letter courses earn credits towards the programme total, even though they do not enter the CGPA?
+- **SU-04-Q1** Is a "Failed" class (neither pass nor re-appear) ever used in practice, or does every non-pass mean re-appear?
+- **SU-04-Q2** Do non-letter courses earn credits towards the programme total, even though they do not enter the CGPA?
 
 ## Known app gaps
 - (reported) The right-hand panel title reads "Dashboard" instead of the module's name.

@@ -80,9 +80,9 @@ Four batches in the same exams (SH-CAL-R10):
   roll of semesters 1 to 6 as a regular student; the moves are recorded only when the batch reaches semester 7.
 
 ## Open questions for the owner
-- Can two cycles be "current" at once (for example a supplementary exam running while the next semester has begun)?
-- Is a cycle's name (e.g. "END SEMESTER NOV/DEC 2022") free text, or must it follow a fixed pattern from year and half?
-- Are arrears and pass percentages counted for each batch on its own (SH-CAL-R13a)? (Suggested: yes.)
+- **SH-CAL-Q1** Can two cycles be "current" at once (for example a supplementary exam running while the next semester has begun)?
+- **SH-CAL-Q2** Is a cycle's name (e.g. "END SEMESTER NOV/DEC 2022") free text, or must it follow a fixed pattern from year and half?
+- **SH-CAL-Q3** Are arrears and pass percentages counted for each batch on its own (SH-CAL-R13a)? (Suggested: yes.)
 
 ## Known app gaps
 - [FIXED 2026-12-21] (2026-12-18) Internal Test Timetable looked subjects up by the cycle's year instead of the batch

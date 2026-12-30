@@ -48,12 +48,12 @@ copies), date printed, who printed it. The sheet itself is built from published 
 - **Transferred / rejoined student**: courses from both branches as registered; the scheme's rejoin column may apply.
 
 ## Open questions for the owner
-- Should a rejoined or transferred student get a different classification (the scheme has a "rejoin categories"
+- **RS-03-Q1** Should a rejoined or transferred student get a different classification (the scheme has a "rejoin categories"
   column the app does not use)?
-- Does "first attempt" count a course failed only because of absence with a medical reason?
-- Can an original be cancelled (for example after a correction), and how is that recorded?
-- Is the sheet also issued semester-wise (semester grade sheets), or only consolidated?
-- May the sheet be printed before the final semester? RS-03-R4 asks only that every registered course is cleared, so the
+- **RS-03-Q2** Does "first attempt" count a course failed only because of absence with a medical reason?
+- **RS-03-Q3** Can an original be cancelled (for example after a correction), and how is that recorded?
+- **RS-03-Q4** Is the sheet also issued semester-wise (semester grade sheets), or only consolidated?
+- **RS-03-Q5** May the sheet be printed before the final semester? RS-03-R4 asks only that every registered course is cleared, so the
   app offers Print for a second-year student without arrears. (Suggested: no, only after the last semester.)
 
 ## Known app gaps

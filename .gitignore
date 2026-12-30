@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Cloudflare: local state, and the access key of the online app
+.wrangler
+.dev.vars*
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

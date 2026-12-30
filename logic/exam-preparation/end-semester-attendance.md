@@ -42,8 +42,8 @@ For each cycle and Q.P. code: each registered student's Present / Absent, who en
 - **Malpractice**: present; the script and report go to the malpractice committee; result WH until decided.
 
 ## Open questions for the owner
-- Should attendance be locked once dummy numbers are given, so the two cannot disagree?
-- Is attendance also taken for labs / project viva here, or only on the practical cover sheet?
+- **EP-13-Q1** Should attendance be locked once dummy numbers are given, so the two cannot disagree?
+- **EP-13-Q2** Is attendance also taken for labs / project viva here, or only on the practical cover sheet?
 
 ## Known app gaps
 - **An absentee's result can never become AB** (seen 2026-12-23, app 5d09268): a student marked absent gets no dummy

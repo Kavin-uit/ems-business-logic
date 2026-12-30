@@ -43,9 +43,9 @@ subject duties), quantity (for per-unit duties, e.g. scripts valued). A range of
 - **External valuer values 120 scripts**: per-unit duty with quantity 120; claim = 120 × rate.
 
 ## Open questions for the owner
-- What is the college's invigilator ratio (one per 30 students? per hall?) and should the app warn below it?
-- Can a teacher invigilate the paper of a subject they teach, or a hall holding their own department's students?
-- Who approves a claim before accounts pays it, and should approval be recorded here?
+- **EP-11-Q1** What is the college's invigilator ratio (one per 30 students? per hall?) and should the app warn below it?
+- **EP-11-Q2** Can a teacher invigilate the paper of a subject they teach, or a hall holding their own department's students?
+- **EP-11-Q3** Who approves a claim before accounts pays it, and should approval be recorded here?
 
 ## Known app gaps
 - EP-11-R1: a second duty for the same person in the same date and session is refused only within one exam cycle;

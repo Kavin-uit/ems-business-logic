@@ -66,13 +66,13 @@ When several batches study together (SH-ARR-R12):
   supplementary result is published she can.
 
 ## Open questions for the owner
-- Does a paper that seniors and juniors write together have one attendance sheet and one run of dummy numbers for
+- **SH-ARR-Q1** Does a paper that seniors and juniors write together have one attendance sheet and one run of dummy numbers for
   everybody (SH-ARR-R12a)? (The app does so; suggested: yes.)
-- For how many attempts is the internal mark carried (Anna University: until passed)? Is there an "improvement of
+- **SH-ARR-Q2** For how many attempts is the internal mark carried (Anna University: until passed)? Is there an "improvement of
   internals" option?
-- Who may sit a supplementary exam: only final-semester students, or any student with arrears? How many arrears at most?
-- If the syllabus/regulation changes, does an arrear student write the old paper or an equivalent new one?
-- Is there a maximum period (e.g. programme length + 3 years) after which arrears can no longer be written?
+- **SH-ARR-Q3** Who may sit a supplementary exam: only final-semester students, or any student with arrears? How many arrears at most?
+- **SH-ARR-Q4** If the syllabus/regulation changes, does an arrear student write the old paper or an equivalent new one?
+- **SH-ARR-Q5** Is there a maximum period (e.g. programme length + 3 years) after which arrears can no longer be written?
 
 ## Known app gaps
 - (seen in code 2026-12-23) The app does not carry internal marks: an arrear attempt reads internal marks of its own

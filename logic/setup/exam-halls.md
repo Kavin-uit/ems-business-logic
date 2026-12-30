@@ -35,9 +35,9 @@ damaged seats by their row and column.
 - **Only 1 candidate for a supplementary paper**: one hall is enough; the rest are not used.
 
 ## Open questions for the owner
-- Should there be a rule for how far apart candidates of the same paper sit (alternate seats, alternate subjects)?
-- Should a hall be marked inactive (not offered) rather than deleted, since used halls cannot be deleted?
-- When a hall's layout is changed after a seating plan is printed, should that plan be refused or re-made?
+- **SU-10-Q1** Should there be a rule for how far apart candidates of the same paper sit (alternate seats, alternate subjects)?
+- **SU-10-Q2** Should a hall be marked inactive (not offered) rather than deleted, since used halls cannot be deleted?
+- **SU-10-Q3** When a hall's layout is changed after a seating plan is printed, should that plan be refused or re-made?
 
 ## Known app gaps
 - (reported) The right-hand panel title reads "Dashboard" instead of the module's name.

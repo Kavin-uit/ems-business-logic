@@ -45,9 +45,9 @@ from the section and range when left empty).
 - **Arrear student of an older regulation**: their lab has another subject code, so it gets its own sitting.
 
 ## Open questions for the owner
-- Must the external examiner be from another college for every lab, or only for final-year labs and project viva?
-- Are practical exams always before the theory exams, and is there a fixed window for them?
-- Is an arrear practical conducted with the regular batch's sitting, or separately?
+- **EP-10-Q1** Must the external examiner be from another college for every lab, or only for final-year labs and project viva?
+- **EP-10-Q2** Are practical exams always before the theory exams, and is there a fixed window for them?
+- **EP-10-Q3** Is an arrear practical conducted with the regular batch's sitting, or separately?
 
 ## Known app gaps
 - EP-10-R5 is not checked by the app: a sitting can be put on a Sunday or holiday, or in a session in which its

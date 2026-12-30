@@ -49,9 +49,9 @@ application links).
 - **Revaluation window closes**: the revaluation link switch is turned off.
 
 ## Open questions for the owner
-- Should a changed rate apply to claims of duties done before the change but claimed after?
-- Should the institution code be locked once any register number exists?
-- Who may turn the student portal switches on and off: COE only, or the Principal too?
+- **SU-12-Q1** Should a changed rate apply to claims of duties done before the change but claimed after?
+- **SU-12-Q2** Should the institution code be locked once any register number exists?
+- **SU-12-Q3** Who may turn the student portal switches on and off: COE only, or the Principal too?
 
 ## Known app gaps
 - (none recorded yet)

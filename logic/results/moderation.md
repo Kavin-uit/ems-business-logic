@@ -47,8 +47,8 @@ result: the moderation marks added and the run they came from.
 - **A mark is corrected after moderation**: the result must be re-finalized; the moderation run should be reviewed.
 
 ## Open questions for the owner
-- Can moderation lift a grade (for example from C to B) or only turn a fail into a pass?
-- Is moderation given on the end semester minimum, on the total, or on both?
+- **RS-01-Q1** Can moderation lift a grade (for example from C to B) or only turn a fail into a pass?
+- **RS-01-Q2** Is moderation given on the end semester minimum, on the total, or on both?
 
 ## Known app gaps
 - (none recorded yet; the app calls its rules "the first version", to be confirmed against the policy above)

@@ -37,9 +37,9 @@ no line saved is not published.
 - **Supplementary results (Jun/Jul)**: published separately from the regular cycle.
 
 ## Open questions for the owner
-- Can a published cycle be unpublished after students have seen it, and who may do so?
-- Should publication be refused while any paper of the cycle still has marks missing?
-- Is the publication date a date only, or should it include a time (results often go live at a set hour)?
+- **SU-14-Q1** Can a published cycle be unpublished after students have seen it, and who may do so?
+- **SU-14-Q2** Should publication be refused while any paper of the cycle still has marks missing?
+- **SU-14-Q3** Is the publication date a date only, or should it include a time (results often go live at a set hour)?
 
 ## Known app gaps
 - (none recorded yet)

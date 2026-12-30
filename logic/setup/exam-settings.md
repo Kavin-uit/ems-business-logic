@@ -43,10 +43,10 @@ Re-appear U, Withheld WH, Withdraw).
 - **Making an old cycle current to correct a result**: allowed, but the current cycle must be switched back afterwards.
 
 ## Open questions for the owner
-- Should a wrongly added cycle with no data be deletable, instead of staying forever?
-- Should making an older cycle current be refused once a later cycle has started (to avoid work going to the wrong
+- **SU-13-Q1** Should a wrongly added cycle with no data be deletable, instead of staying forever?
+- **SU-13-Q2** Should making an older cycle current be refused once a later cycle has started (to avoid work going to the wrong
   session)?
-- Is the Supplementary cycle tied to the Even or the Odd semester for arrears with the "respective odd/even" rule?
+- **SU-13-Q3** Is the Supplementary cycle tied to the Even or the Odd semester for arrears with the "respective odd/even" rule?
 
 ## Known app gaps
 - (none recorded yet)

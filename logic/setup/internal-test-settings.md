@@ -38,10 +38,10 @@ the attendance closure date and prescribed hours; and a general code and name.
   questions).
 
 ## Open questions for the owner
-- How are test marks converted into the subject's internal mark (best two of three, average, weightage)? The app
+- **SU-15-Q1** How are test marks converted into the subject's internal mark (best two of three, average, weightage)? The app
   currently takes the internal mark as typed.
-- Is a retest a separate test record, or a second attempt on the same test?
-- What does "hours / mark" mean in this college: attendance hours that earn one internal mark?
+- **SU-15-Q2** Is a retest a separate test record, or a second attempt on the same test?
+- **SU-15-Q3** What does "hours / mark" mean in this college: attendance hours that earn one internal mark?
 
 ## Known app gaps
 - (none recorded yet)

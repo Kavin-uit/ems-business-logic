@@ -46,8 +46,8 @@ bundle reference number (B.R.No.).
 - **Supplementary exam with one candidate**: one number, one cover, B.R.No. `BR26SP001`.
 
 ## Open questions for the owner
-- Are labs, projects and viva dummy-numbered at all, or marked only by register number?
-- Is a dummy number unique per cycle, or per paper (some colleges restart at 1 for each paper)?
+- **EP-14-Q1** Are labs, projects and viva dummy-numbered at all, or marked only by register number?
+- **EP-14-Q2** Is a dummy number unique per cycle, or per paper (some colleges restart at 1 for each paper)?
 
 ## Known app gaps
 - **An absentee's result can never become AB** (seen 2026-12-23, app 5d09268): a student marked absent gets no dummy

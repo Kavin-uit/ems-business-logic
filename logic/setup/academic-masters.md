@@ -39,7 +39,7 @@ Each entry shows where it is used (e.g. "12 students, 40 subjects").
 - **A batch year typed wrongly (2062)**: it can be deleted while nothing uses it.
 
 ## Open questions for the owner
-- Should a department be renamed in place (e.g. "IT" to "Information Technology") and the new name carried to every
+- **SU-17-Q1** Should a department be renamed in place (e.g. "IT" to "Information Technology") and the new name carried to every
   record, or added as a new entry?
 
 ## Known app gaps

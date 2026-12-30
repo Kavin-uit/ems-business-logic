@@ -5,7 +5,11 @@ that people and AI tools can understand how the college runs its exams and resul
 
 - **The rules**: `logic/` (start with `logic/README.md`). Plain markdown files; edit them directly.
 - **The viewer**: a small React app that shows the rules with the EMS menu, a search box and the status of each rule
-  (DRAFT or CONFIRMED by the owner) and the open questions.
+  (DRAFT or CONFIRMED by the owner), the app bugs found, and the questions for the college.
+- **Questions for the college**: the open questions as multiple choice (`#/questions` in the viewer). Each answer is saved at
+  once: online in the app's database, on this PC in `questions/answers.json`. `npm run questions` brings the online answers
+  here and lists those still to be written into the rules.
+- **Online**: `npm run deploy` publishes it as a Cloudflare Worker with a D1 database, behind a private link (see CLAUDE.md).
 
 ```
 logic/

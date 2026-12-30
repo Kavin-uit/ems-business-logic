@@ -51,9 +51,9 @@ batch, branch, regular / arrear / both, Q.P. code.
 - **A student absent for a theory paper**: should show AB, UA — but see Known app gaps.
 
 ## Open questions for the owner
-- Is the ESE rounding (halves up, to a whole mark) the university's rule, or should ESE keep decimals?
-- Who may finalize: COE alone, or also the Deputy COE? Is a result passing board approval recorded?
-- Revaluation / retotalling: there is no screen for it; should a revalued mark come through here, and does it replace
+- **RS-04-Q1** Is the ESE rounding (halves up, to a whole mark) the university's rule, or should ESE keep decimals?
+- **RS-04-Q2** Who may finalize: COE alone, or also the Deputy COE? Is a result passing board approval recorded?
+- **RS-04-Q3** Revaluation / retotalling: there is no screen for it; should a revalued mark come through here, and does it replace
   or only raise the old mark?
 
 ## Known app gaps

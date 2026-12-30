@@ -44,10 +44,10 @@ compulsory, sub-division, maximum mark, and optionally Bloom's level, CO and PO 
 - **Paper valued out of 75**: no default; the COE must save a template before marks can be entered.
 
 ## Open questions for the owner
-- Is Part A 10 × 2 + Part B 5 × 16 the college's real pattern under Regulation 2021, or is it 10 × 2 + 5 × 13 + 1 × 15
+- **EP-16-Q1** Is Part A 10 × 2 + Part B 5 × 16 the college's real pattern under Regulation 2021, or is it 10 × 2 + 5 × 13 + 1 × 15
   (Anna University R2021)?
-- Should the template come from the setter's paper (EP-05) rather than be typed at the valuation stage?
-- Are Bloom's level and CO / PO mapping required for accreditation (NBA) reports, and must they be filled for every
+- **EP-16-Q2** Should the template come from the setter's paper (EP-05) rather than be typed at the valuation stage?
+- **EP-16-Q3** Are Bloom's level and CO / PO mapping required for accreditation (NBA) reports, and must they be filled for every
   question?
 
 ## Known app gaps

@@ -54,12 +54,12 @@ papers) and the total.
 - **Late submission**: the programme has a late fee, but the form does not add it by itself (see questions).
 
 ## Open questions for the owner
-- When and how is the late fee charged: per form after a cut-off date, entered by hand, or not at all?
-- A form mixing SWAYAM and ordinary papers is charged the application fee once (the devs marked this PROVISIONAL):
+- **EP-03-Q1** When and how is the late fee charged: per form after a cut-off date, entered by hand, or not at all?
+- **EP-03-Q2** A form mixing SWAYAM and ordinary papers is charged the application fee once (the devs marked this PROVISIONAL):
   is that right?
-- Should the app record that a form was submitted and the fee paid, so a student without a paid form is kept off the
+- **EP-03-Q3** Should the app record that a form was submitted and the fee paid, so a student without a paid form is kept off the
   hall ticket / attendance?
-- Does a 7.5% quota student pay the arrear fee of the subject or the programme's flat "additional fee per paper"?
+- **EP-03-Q4** Does a 7.5% quota student pay the arrear fee of the subject or the programme's flat "additional fee per paper"?
 
 ## Known app gaps
 - (none recorded yet)

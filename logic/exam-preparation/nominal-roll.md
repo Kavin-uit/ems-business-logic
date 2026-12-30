@@ -49,9 +49,9 @@ yet passed).
   non-regular in strength reports, but is still on the roll like everyone else.
 
 ## Open questions for the owner
-- When a student has an arrear and the subject's syllabus changed (new regulation), do they write the old paper or the
+- **EP-01-Q1** When a student has an arrear and the subject's syllabus changed (new regulation), do they write the old paper or the
   new equivalent?
-- Can a student be kept off the roll for a cycle (detained for attendance shortage, fee not paid), and who decides?
+- **EP-01-Q2** Can a student be kept off the roll for a cycle (detained for attendance shortage, fee not paid), and who decides?
 
 ## Known app gaps
 - (2026-12-24) Past rolls cannot be opened (EP-01-R7): "For the exam held" offers only the batches' years and the current

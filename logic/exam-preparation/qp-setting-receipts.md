@@ -47,9 +47,9 @@ translation is needed, date received, Used / Not used, remarks, and (optionally)
   a code with setters appointed cannot be cleared (EP-04-R6).
 
 ## Open questions for the owner
-- How many setters / sets does the college ask for per paper (one internal and one external? two sets each)?
-- Must a setter be external for end-semester papers, and may a staff member set a paper for a subject they teach?
-- What remuneration is paid per paper set and per answer scheme, and is it claimed here or under Duty Claims?
+- **EP-05-Q1** How many setters / sets does the college ask for per paper (one internal and one external? two sets each)?
+- **EP-05-Q2** Must a setter be external for end-semester papers, and may a staff member set a paper for a subject they teach?
+- **EP-05-Q3** What remuneration is paid per paper set and per answer scheme, and is it claimed here or under Duty Claims?
 
 ## Known app gaps
 - (2026-12-24) A request under a reference number already used in the cycle is refused with the wrong message: "This set

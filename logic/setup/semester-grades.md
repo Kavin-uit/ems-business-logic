@@ -39,9 +39,9 @@ classification text (Outstanding, Excellent, ...), grade letter and grade point.
 - **A batch with no scheme**: results cannot be processed until a scheme covering that batch exists.
 
 ## Open questions for the owner
-- Should the app refuse a scheme that leaves a gap (e.g. 49 to 50 with decimal marks like 49.5)?
-- Is the grade decided on the rounded or the raw total, and is rounding half-up?
-- Can a scheme be deleted after it is used for results? The app allows deleting a scheme by batch.
+- **SU-05-Q1** Should the app refuse a scheme that leaves a gap (e.g. 49 to 50 with decimal marks like 49.5)?
+- **SU-05-Q2** Is the grade decided on the rounded or the raw total, and is rounding half-up?
+- **SU-05-Q3** Can a scheme be deleted after it is used for results? The app allows deleting a scheme by batch.
 
 ## Known app gaps
 - (reported) The right-hand panel title reads "Dashboard" instead of the module's name.

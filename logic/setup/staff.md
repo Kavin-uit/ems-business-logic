@@ -47,10 +47,10 @@ and the subjects handled with section.
 - **Remuneration claim**: fare, distance and bank details are what the duty claim (EP-11) pays against.
 
 ## Open questions for the owner
-- Should a staff member with status Relieved or Retired be refused as handling staff automatically, or is it just a
+- **SU-07-Q1** Should a staff member with status Relieved or Retired be refused as handling staff automatically, or is it just a
   warning?
-- Must a staff code be unique? The app checks only the login ID.
-- Is "same college" for externals decided by the institution field, and should the app block such an appointment?
+- **SU-07-Q2** Must a staff code be unique? The app checks only the login ID.
+- **SU-07-Q3** Is "same college" for externals decided by the institution field, and should the app block such an appointment?
 
 ## Known app gaps
 - (reported) The right-hand panel title reads "Dashboard" instead of the module's name.

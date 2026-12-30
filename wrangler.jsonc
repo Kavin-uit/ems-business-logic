@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The online app: https://<name>.<account's subdomain>.workers.dev. Publish a new version with "npm run deploy".
+  "name": "ems-business-logic",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Every request goes through the Worker first, so nothing is shown without the access key (secret ACCESS_KEY).
+  "assets": { "directory": "dist", "binding": "ASSETS", "run_worker_first": true },
+  "d1_databases": [{ "binding": "DB", "database_name": "ems-business-logic", "database_id": "39d428fd-382f-4d88-ad92-b90be98f7efd", "migrations_dir": "migrations" }]
+}

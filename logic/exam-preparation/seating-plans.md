@@ -50,10 +50,10 @@ seat number, and whether the plan is locked.
 - **Differently-abled student needs a ground-floor hall or scribe**: seated separately by hand (see questions).
 
 ## Open questions for the owner
-- May students of different years share a bench, not only a hall (EP-09-R8a)? (Suggested: yes.)
-- Which pattern does the college use by default, and must the plan mix departments (branch arrangement)?
-- How are students with a scribe or extra time seated: a separate hall, and is that recorded anywhere?
-- Is the plan shown to students before the exam (notice board) or only at the hall door?
+- **EP-09-Q1** May students of different years share a bench, not only a hall (EP-09-R8a)? (Suggested: yes.)
+- **EP-09-Q2** Which pattern does the college use by default, and must the plan mix departments (branch arrangement)?
+- **EP-09-Q3** How are students with a scribe or extra time seated: a separate hall, and is that recorded anywhere?
+- **EP-09-Q4** Is the plan shown to students before the exam (notice board) or only at the hall door?
 
 ## Known app gaps
 - Halls too small (EP-09-R5): the screen gives only a count of students without a seat, not who they are, and Save

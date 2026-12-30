@@ -48,13 +48,11 @@ register).
   Q.P. code.
 
 ## Open questions for the owner
-- Should labs, projects and viva voce really carry a Q.P. code, or should they be identified by subject code and
+- **EP-04-Q1** Should labs, projects and viva voce really carry a Q.P. code, or should they be identified by subject code and
   register number only (they are not dummy-numbered in most colleges)?
-- Is the automatic pattern (year, O/E, department, semester, serial) the college's real pattern, or does the COE use
+- **EP-04-Q2** Is the automatic pattern (year, O/E, department, semester, serial) the college's real pattern, or does the COE use
   another one?
-- When the same subject is written as regular by one batch and arrear by an older batch in the same cycle, is it one
-  Q.P. (one paper) or two?
-- The app keeps ONE Q.P. code per subject and replaces it when a later arrear or supplementary exam gives the subject
+- **EP-04-Q4** The app keeps ONE Q.P. code per subject and replaces it when a later arrear or supplementary exam gives the subject
   a new code, so an earlier cycle's screens (e.g. semester 1 Internal Test Attendance) now show the later code
   (CS1003 shows QPCS1003A2). Should a past cycle keep showing the code it was written under? (EP-04-R1; seen 2026-12-24)
 

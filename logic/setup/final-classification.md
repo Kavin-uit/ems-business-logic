@@ -38,10 +38,10 @@ classification texts: first attempt, cleared with arrear, and for rejoin categor
 - **A student transferred from another college**: classified as the owner decides (see open questions).
 
 ## Open questions for the owner
-- Does a transfer (not a rejoin) count as a "rejoin category" for classification?
-- Anna University also requires completing the programme within a fixed number of years for Distinction. Should the
+- **SU-06-Q1** Does a transfer (not a rejoin) count as a "rejoin category" for classification?
+- **SU-06-Q2** Anna University also requires completing the programme within a fixed number of years for Distinction. Should the
   app check the duration, or is it covered by "first attempt"?
-- Does a withdrawal from an exam (permitted, not absent) count as a first attempt?
+- **SU-06-Q3** Does a withdrawal from an exam (permitted, not absent) count as a first attempt?
 
 ## Known app gaps
 - (reported) The right-hand panel title reads "Dashboard" instead of the module's name.

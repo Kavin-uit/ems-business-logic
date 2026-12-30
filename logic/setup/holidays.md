@@ -35,9 +35,9 @@ holiday"), and whether it is a full day or only some periods (I to VIII).
 - **A festival date shifts by a day (lunar calendar)**: the record is edited to the new date.
 
 ## Open questions for the owner
-- Should adding a holiday on a date that already has an exam be refused, warned about, or should it move the exam?
-- Are second Saturdays (or all Saturdays) holidays in this college, and should there be a one-step add like Sundays?
-- Do holidays differ by programme (e.g. PG works on a UG holiday)? The app keeps one calendar for the whole college.
+- **SU-11-Q1** Should adding a holiday on a date that already has an exam be refused, warned about, or should it move the exam?
+- **SU-11-Q2** Are second Saturdays (or all Saturdays) holidays in this college, and should there be a one-step add like Sundays?
+- **SU-11-Q3** Do holidays differ by programme (e.g. PG works on a UG holiday)? The app keeps one calendar for the whole college.
 
 ## Known app gaps
 - (reported) The right-hand panel title reads "Dashboard" instead of the module's name.

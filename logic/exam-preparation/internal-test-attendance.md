@@ -36,10 +36,10 @@ For each cycle, test and subject: each student's Present / Absent, who entered i
 - **Student wrongly marked absent**: the COE re-enters the sheet; the change replaces the old one.
 
 ## Open questions for the owner
-- Is there a retest for students absent from an internal test (medical / OD), and how is its mark recorded?
-- Does internal test attendance count towards the attendance percentage that decides eligibility (AS, shortage)?
-- How late may a student enter an internal test and still be marked present?
-- MODEL has no attendance in Internal Test Settings, yet this screen still lists its papers and lets attendance be
+- **EP-12-Q1** Is there a retest for students absent from an internal test (medical / OD), and how is its mark recorded?
+- **EP-12-Q2** Does internal test attendance count towards the attendance percentage that decides eligibility (AS, shortage)?
+- **EP-12-Q3** How late may a student enter an internal test and still be marked present?
+- **EP-12-Q4** MODEL has no attendance in Internal Test Settings, yet this screen still lists its papers and lets attendance be
   taken. Should a test without attendance be offered here at all? (seen 2026-12-24)
 
 ## Known app gaps

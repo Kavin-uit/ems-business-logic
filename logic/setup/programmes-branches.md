@@ -54,11 +54,11 @@ terms, and the regulation that batch follows.
   brought forward to 2026.
 
 ## Open questions for the owner
-- Can one branch be offered with different codes in different regulations, or is the branch code permanent for the
+- **SU-01-Q1** Can one branch be offered with different codes in different regulations, or is the branch code permanent for the
   college's whole life?
-- If fees are set both on the branch and on each subject (SU-02 requires exam and arrear fee per subject), which one
+- **SU-01-Q2** If fees are set both on the branch and on each subject (SU-02 requires exam and arrear fee per subject), which one
   wins on the exam application form?
-- Should the app refuse to delete a batch's details of a level, category or branch while that batch has students or
+- **SU-01-Q3** Should the app refuse to delete a batch's details of a level, category or branch while that batch has students or
   subjects, even when the record also exists for other batches (SU-01-R9)? (Suggested: yes, refuse.)
 
 ## Known app gaps

@@ -50,11 +50,11 @@ Practical** with each maximum), the status (Draft / Uploaded) and, per student, 
 - **Marks keyed against the wrong student found after upload**: unlock with a reason, correct, upload again.
 
 ## Open questions for the owner
-- Lab maxima: is the lab external mark out of 100 converted to 60 (or 40), and what are the record and practical
+- **RS-06-Q1** Lab maxima: is the lab external mark out of 100 converted to 60 (or 40), and what are the record and practical
   maxima in the split mode (for example 20 + 80)?
-- Is project work entered as one total, or as review / report / viva parts?
-- Is the external examiner always from another college for practicals and projects?
-- Can a practical arrear be cleared in a supplementary exam, or only in the next regular practical exam?
+- **RS-06-Q2** Is project work entered as one total, or as review / report / viva parts?
+- **RS-06-Q3** Is the external examiner always from another college for practicals and projects?
+- **RS-06-Q4** Can a practical arrear be cleared in a supplementary exam, or only in the next regular practical exam?
 
 ## Known app gaps
 - (none recorded yet)

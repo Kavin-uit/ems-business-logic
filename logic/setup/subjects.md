@@ -54,10 +54,10 @@ mapping and Bloom's level) and handling staff with section.
 - **A laboratory has 1.5 credits**: decimal credits are allowed (e.g. 0-0-3-1.5).
 
 ## Open questions for the owner
-- Is the subject code unique per regulation (the university's rule) rather than per batch and branch? The app checks
+- **SU-02-Q1** Is the subject code unique per regulation (the university's rule) rather than per batch and branch? The app checks
   only year + branch.
-- After results are published, may credits or the mark split still be edited, and if so who approves it?
-- For an arrear under a changed syllabus, which code does the student write (see EP-01 open question)?
+- **SU-02-Q2** After results are published, may credits or the mark split still be edited, and if so who approves it?
+- **SU-02-Q3** For an arrear under a changed syllabus, which code does the student write (see EP-01 open question)?
 
 ## Known app gaps
 - (reported) On an empty system the Academic year filter only offers the current year plus years that already have

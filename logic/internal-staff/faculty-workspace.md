@@ -30,10 +30,10 @@ Nothing yet: the dev app has no screen or server module for it (checked 2026-12-
 - **Student below the attendance limit**: flagged early so the HOD can warn the student before the exam.
 
 ## Open questions for the owner
-- Is this module wanted now, and what is its first scope: attendance, internal marks, or both?
-- Is class attendance taken per hour (period) or per day, and what is the shortage limit (for example 75%)?
-- Must the HOD approve marks before they reach the COE?
-- Can faculty see end semester results of their subjects (result analysis)?
+- **IS-01-Q1** Is this module wanted now, and what is its first scope: attendance, internal marks, or both?
+- **IS-01-Q2** Is class attendance taken per hour (period) or per day, and what is the shortage limit (for example 75%)?
+- **IS-01-Q3** Must the HOD approve marks before they reach the COE?
+- **IS-01-Q4** Can faculty see end semester results of their subjects (result analysis)?
 
 ## Known app gaps
 - (2026-12-23) The module is not built; only its menu entry and permission exist.

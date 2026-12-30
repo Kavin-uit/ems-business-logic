@@ -6,8 +6,12 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "deploy": "npm run questions:check && npm run build && wrangler d1 migrations apply DB --remote && wrangler deploy",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "questions": "node scripts/questions.mjs",
+    "questions:local": "node scripts/questions.mjs local",
+    "questions:check": "node scripts/questions.mjs check"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
@@ -20,6 +24,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "oxlint": "^1.98.0",
-    "vite": "^8.4.5"
+    "vite": "^8.4.5",
+    "wrangler": "^4.177.0"
   }
 }

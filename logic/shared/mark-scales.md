@@ -50,10 +50,10 @@ Batch 2022 scales: theory CIA 40 (min 20), ESE 60 (min 30), TOT 100 (min 50); la
 - A paper valued out of 60 itself (CON max = ESE max = 60): no conversion; but with 0 decimal places a typed 45.5 is kept as 46 (SH-MRK-R8).
 
 ## Open questions for the owner
-- Is "round half up" the college's rule for VAL → ESE, or should the converted mark be kept with decimals until the total?
-- Is rounding applied once on the total, or on ESE and again on the total? (Borderline 49.5 totals matter.)
-- Are AB in CIA and AS (shortage) treated the same, or does shortage of attendance bar the student from the ESE altogether?
-- Is the 70 : 30 theory : practical split the same for every theory cum practical course of regulation 2021?
+- **SH-MRK-Q1** Is "round half up" the college's rule for VAL → ESE, or should the converted mark be kept with decimals until the total?
+- **SH-MRK-Q2** Is rounding applied once on the total, or on ESE and again on the total? (Borderline 49.5 totals matter.)
+- **SH-MRK-Q3** Are AB in CIA and AS (shortage) treated the same, or does shortage of attendance bar the student from the ESE altogether?
+- **SH-MRK-Q4** Is the 70 : 30 theory : practical split the same for every theory cum practical course of regulation 2021?
 
 ## Known app gaps
 - (none recorded yet)

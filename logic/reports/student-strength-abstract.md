@@ -33,10 +33,10 @@ stated, Total, and a grand total line. Excel export.
 - **A student discontinued after the roll was saved**: they still count until the roll is corrected.
 
 ## Open questions for the owner
-- Should the abstract also split regular and non-regular (transfer, rejoin, lateral) students, or by category (OC, BC,
+- **RP-01-Q1** Should the abstract also split regular and non-regular (transfer, rejoin, lateral) students, or by category (OC, BC,
   MBC, SC/ST) as the university form asks?
-- Should arrear-only candidates be shown separately from students writing their current semester?
-- Is the abstract per cycle enough, or is a per-day (per-session) strength needed for hall planning?
+- **RP-01-Q2** Should arrear-only candidates be shown separately from students writing their current semester?
+- **RP-01-Q3** Is the abstract per cycle enough, or is a per-day (per-session) strength needed for hall planning?
 
 ## Known app gaps
 - (none recorded yet)

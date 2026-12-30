@@ -61,12 +61,12 @@ Break, Discontinued) with the semester it applies from, NCRF eligibility, photo 
 - **Lateral entry from a diploma**: mode Lateral, semester admitted 3, NCRF eligibility Diploma.
 
 ## Open questions for the owner
-- Are the 100 students of a department split into two sections of 50, and how are they put into sections? (The
+- **SU-03-Q1** Are the 100 students of a department split into two sections of 50, and how are they put into sections? (The
   automation data uses sections A and B of 50.)
-- When register numbers are generated after a late admission, should the latecomer take the next free number, or must
+- **SU-03-Q2** When register numbers are generated after a late admission, should the latecomer take the next free number, or must
   numbers stay in strict name order (renumbering others)? Renumbering after hall tickets are issued seems unsafe.
-- Is "regular student" decided by the mode of admission alone, or by "admitted in semester 1 and never moved"?
-- Who may correct a name after the grade sheet is printed, and must the old name be kept for audit?
+- **SU-03-Q3** Is "regular student" decided by the mode of admission alone, or by "admitted in semester 1 and never moved"?
+- **SU-03-Q4** Who may correct a name after the grade sheet is printed, and must the old name be kept for audit?
 
 ## Known app gaps
 - (reported) On an empty system the Academic year filter offers only the current year plus years that already have

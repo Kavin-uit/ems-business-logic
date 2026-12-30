@@ -38,9 +38,9 @@ For each cycle, test, batch and subject: the test date and session (FN / AN).
 - **Elective with only part of the class**: still one paper on the timetable; only the students who chose it sit.
 
 ## Open questions for the owner
-- How many internal tests per semester (two CIAs and one model exam?) and which ones count towards the CIA mark?
-- Is a theory-cum-practical subject's internal test written, or is it assessed like a lab?
-- Should the timetable list electives only for the students who chose them (from the roll), rather than the whole
+- **EP-08-Q1** How many internal tests per semester (two CIAs and one model exam?) and which ones count towards the CIA mark?
+- **EP-08-Q2** Is a theory-cum-practical subject's internal test written, or is it assessed like a lab?
+- **EP-08-Q3** Should the timetable list electives only for the students who chose them (from the roll), rather than the whole
   branch?
 
 ## Known app gaps

@@ -47,10 +47,10 @@ For each cycle, student and subject: a mark, AB, AS, or nothing yet; who saved i
 - **Arrear paper in a later cycle**: the old internal mark is reused with the new end-semester mark.
 
 ## Open questions for the owner
-- How is the CIA mark worked out (best two of three tests? tests + assignments + attendance?) and should the app
+- **EP-15-Q1** How is the CIA mark worked out (best two of three tests? tests + assignments + attendance?) and should the app
   compute it from Internal Test Attendance and test marks instead of taking one final mark?
-- What attendance percentage gives AS (75%? with condonation from 65%?), and is AS per subject or per semester?
-- A mark with more decimals than Exam Settings allows (0 here) is rounded by the app (35.5 becomes 36) instead of
+- **EP-15-Q2** What attendance percentage gives AS (75%? with condonation from 65%?), and is AS per subject or per semester?
+- **EP-15-Q3** A mark with more decimals than Exam Settings allows (0 here) is rounded by the app (35.5 becomes 36) instead of
   being refused. Is rounding acceptable, or must it be refused? (EP-15-R2; seen 2026-12-24 in the dev code)
 
 ## Known app gaps

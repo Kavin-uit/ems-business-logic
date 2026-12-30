@@ -45,13 +45,13 @@ reference number, letter date, up to five valuation dates (each FN or AN), and t
   under Duty Allotments and Claims (EP-11).
 
 ## Open questions for the owner
-- Is there a maximum number of scripts an examiner may value per day (Anna University uses a daily limit)?
-- Must every theory paper have at least one external examiner, or can internal staff value alone?
-- Should a teacher be stopped from valuing scripts of a subject they taught this semester?
-- When seniors write a paper as an arrear with the juniors (SH-ARR-R12), the screen lists the subject once for each batch.
+- **EP-06-Q1** Is there a maximum number of scripts an examiner may value per day (Anna University uses a daily limit)?
+- **EP-06-Q2** Must every theory paper have at least one external examiner, or can internal staff value alone?
+- **EP-06-Q3** Should a teacher be stopped from valuing scripts of a subject they taught this semester?
+- **EP-06-Q4** When seniors write a paper as an arrear with the juniors (SH-ARR-R12), the screen lists the subject once for each batch.
   Is one appointment for the whole paper enough, or one for each batch's scripts? (The test plan makes one for each: the
   same examiner, on the same day.)
-- May one examiner be appointed for two papers in the same session? The app does not check it; the test plan avoids it.
+- **EP-06-Q5** May one examiner be appointed for two papers in the same session? The app does not check it; the test plan avoids it.
 
 ## Known app gaps
 - The script count shown is every registered student's, not those who attended; the devs plan to subtract

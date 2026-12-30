@@ -34,9 +34,9 @@ Per unlock: the sheet, who unlocked it, when, and the reason (5 to 300 character
   the audit shows who did it.
 
 ## Open questions for the owner
-- Who should hold this permission: only the COE, or also the Deputy COE / camp officer?
-- Should an unlock need a second person's approval (maker-checker)?
-- Should the student's old and new marks be printed in an amendment report for the board?
+- **RS-07-Q1** Who should hold this permission: only the COE, or also the Deputy COE / camp officer?
+- **RS-07-Q2** Should an unlock need a second person's approval (maker-checker)?
+- **RS-07-Q3** Should the student's old and new marks be printed in an amendment report for the board?
 
 ## Known app gaps
 - (none recorded yet)

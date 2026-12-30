@@ -50,12 +50,12 @@ Institution code 7312, batch 2022, branch CSE code 104, ECE code 106.
 - Run attempted before Institution Settings has an institution code: refused, nothing is numbered.
 
 ## Open questions for the owner
-- When a student transfers to another branch, do they keep their register number or get a new one in the new branch
+- **SH-REG-Q1** When a student transfers to another branch, do they keep their register number or get a new one in the new branch
   (with the Transfer range 701+)? The app gives a Transfer range, which suggests a new number.
-- When does anyone get a number from the Rejoin range (501–700, SH-REG-R4), if a student who rejoins keeps the old one
+- **SH-REG-Q2** When does anyone get a number from the Rejoin range (501–700, SH-REG-R4), if a student who rejoins keeps the old one
   (SH-REG-R10)?
-- Is the Regular range limit of 200 per branch enough, and what happens when a branch has more than 200 students?
-- Must the name order follow the name as on the school certificate (initials first or last)?
+- **SH-REG-Q3** Is the Regular range limit of 200 per branch enough, and what happens when a branch has more than 200 students?
+- **SH-REG-Q4** Must the name order follow the name as on the school certificate (initials first or last)?
 
 ## Known app gaps
 - (none recorded yet)
