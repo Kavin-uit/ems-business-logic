@@ -1,6 +1,6 @@
 # Question Paper Template (EP-16)
 
-Menu: Exam Preparation · Dev screen: `apps/client/src/features/external-marks/QpTemplatePage.tsx`, `apps/server/src/external-marks/qp-template.service.ts` · Automation: none yet (the default template is used by the full flow's theory mark entry)
+Menu: Exam Preparation · Dev screen: `apps/client/src/features/external-marks/QpTemplatePage.tsx`, `apps/server/src/external-marks/qp-template.service.ts` · Automation: `tests/exam-preparation/15-question-paper-template.spec.ts` (edits on a temporary paper only; the default template is also used by theory mark entry)
 
 ## Purpose
 Describes the structure of each written question paper of the cycle: its parts (sections), questions, either / or
