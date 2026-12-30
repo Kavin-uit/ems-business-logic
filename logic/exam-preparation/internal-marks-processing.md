@@ -52,6 +52,8 @@ For each cycle, student and subject: a mark, AB, AS, or nothing yet; who saved i
 - **EP-15-Q2** What attendance percentage gives AS (75%? with condonation from 65%?), and is AS per subject or per semester?
 - **EP-15-Q3** A mark with more decimals than Exam Settings allows (0 here) is rounded by the app (35.5 becomes 36) instead of
   being refused. Is rounding acceptable, or must it be refused? (EP-15-R2; seen 2026-12-24 in the dev code)
+- **EP-15-Q4** What must stand at the top of a printed internal marks list? The app prints the students and marks with no title:
+  no exam, batch, department or section (seen 2026-12-30). See also RS-01-Q3.
 
 ## Known app gaps
 - (seen in code 2026-12-24, app 5d09268) Internal marks of a cycle whose results are **published** can still be typed,

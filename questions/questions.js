@@ -584,6 +584,13 @@ export const QUESTIONS = [
     options: ['Refuse it and ask for a whole number', 'Round it to 36'],
   },
   {
+    id: 'EP-15-Q4',
+    also: ['RS-01-Q3'],
+    ask: 'What must stand at the top of a printed internal marks list or moderation list?',
+    now: 'The internal marks list has no title at all. The moderation list says the batch and semester, but not the exam.',
+    options: ['The college name, exam, batch, department and semester', 'The exam, batch, department and semester', 'Nothing more than now'],
+  },
+  {
     id: 'EP-16-Q1',
     ask: 'What is the pattern of a 100-mark question paper?',
     now: 'The app uses Part A 10 × 2 and Part B 5 × 16.',

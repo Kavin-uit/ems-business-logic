@@ -49,6 +49,8 @@ result: the moderation marks added and the run they came from.
 ## Open questions for the owner
 - **RS-01-Q1** Can moderation lift a grade (for example from C to B) or only turn a fail into a pass?
 - **RS-01-Q2** Is moderation given on the end semester minimum, on the total, or on both?
+- **RS-01-Q3** Must the printed moderation list name the exam (for example NOV/DEC 2025)? The app prints the batch and
+  semester only (seen 2026-12-30). Asked together with EP-15-Q4.
 
 ## Known app gaps
 - (none recorded yet; the app calls its rules "the first version", to be confirmed against the policy above)
