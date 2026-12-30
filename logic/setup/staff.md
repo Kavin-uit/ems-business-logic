@@ -33,7 +33,8 @@ and the subjects handled with section.
 - **SU-07-R5** [DRAFT] The same subject and section cannot be listed twice for one person; several people may share a
   subject in different sections.
 - **SU-07-R6** [DRAFT] The retirement date cannot be before the date of birth; emails must be valid.
-- **SU-07-R7** [DRAFT] Contact and bank details are seen and changed only by users with Full access to Staff.
+- **SU-07-R7** [CONFIRMED 2026-12-30] Contact and bank details are seen, changed and exported only by users with Full access
+  to Staff. A user with Read access sees the rest of the record, but not these.
 - **SU-07-R8** [DRAFT] An external examiner should not value scripts of the college they belong to (conflict of
   interest).
 

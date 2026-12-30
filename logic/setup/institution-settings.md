@@ -32,8 +32,9 @@ application links).
 - **SU-12-R3** [DRAFT] The PIN code is exactly 6 digits. Numbers stay within their stated range; amounts are never
   negative.
 - **SU-12-R4** [DRAFT] A saved mail password is never shown again; leaving it untouched keeps it.
-- **SU-12-R5** [DRAFT] The Controller's signature is printed on mark statements by default; the Principal's only when
-  chosen.
+- **SU-12-R5** [CONFIRMED 2026-12-30] The Controller of Examinations' signature is printed on the grade sheet unless it is
+  switched off; the Principal's only when its box is ticked.
+- **SU-12-R5a** [DRAFT] The same holds for the semester mark statements.
 - **SU-12-R6** [DRAFT] Remuneration claims (EP-11) are paid at the rates in force on the day of the duty.
 - **SU-12-R7** [DRAFT] A switched-off module or link is not available to anyone, whatever their privileges (e.g.
   revaluation apply link off after the last date).

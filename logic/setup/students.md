@@ -38,15 +38,18 @@ Break, Discontinued) with the semester it applies from, NCRF eligibility, photo 
 - **SU-03-R6** [DRAFT] A student with registrations or results cannot be deleted; set the status to Discontinued
   instead.
 - **SU-03-R7** [DRAFT] The date of birth is a real date between 1940 and today; Aadhaar is 12 digits; email must be
-  valid; the photo is a passport-size JPEG/PNG/WebP under 1 MB.
-- **SU-03-R8** [DRAFT] Parent contact and ID numbers (Aadhaar, EMIS, UMIS, ABC ID) are seen and changed only by users
-  with Full access to Students.
+  valid.
+- **SU-03-R8** [CONFIRMED 2026-12-30] Parent and contact details (parent name and relation, address, phone, email) and ID
+  numbers (Aadhaar, EMIS, UMIS, ABC ID) are seen, changed and exported only by users with Full access to Students. A user
+  with Read access sees the rest of the record, but not these.
 - **SU-03-R9** [DRAFT] A "regular" student is one admitted in semester 1 by Regular mode; Transfer, Rejoin and Lateral
   students are counted as non-regular in strength reports (RP-01).
 - **SU-03-R10** [CONFIRMED 2026-12-24] A lateral entry student is entered in the batch they sit with, semester admitted 3:
   one who joins the second year in 2023 goes into batch 2022 (SH-CAL-R11), and gets a register number of that batch
   (SH-REG-R9).
 - **SU-03-R11** [CONFIRMED 2026-12-26] Each department admits 100 students in every batch.
+- **SU-03-R12** [CONFIRMED 2026-12-30] A student's photo may be any picture, also a large one from a phone: it is made
+  passport size and saved small. A file that is not a picture is refused.
 
 ## Real-time scenarios
 - **Name correction after semester 2 (spelling as per the 10th certificate)**: the name is corrected here; every future

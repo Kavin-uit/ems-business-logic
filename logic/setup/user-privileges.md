@@ -27,8 +27,8 @@ Each module is either **levelled** (No access / Read / Full) or a **switch** (Al
 - **SU-16-R3** [DRAFT] An override ends on its expiry date; after that the role's level applies again. Each override
   carries a reason, for audit.
 - **SU-16-R4** [DRAFT] A switch module (e.g. Result Publication, Exam Settings) is Allow or Deny only; there is no Read.
-- **SU-16-R5** [DRAFT] Read access shows a record without the sensitive parts (student parent contact and ID numbers,
-  staff contact and bank details); only Full access shows and changes them.
+- **SU-16-R5** [CONFIRMED 2026-12-30] Read access shows a record without the sensitive parts (student parent contact and ID
+  numbers, SU-03-R8; staff contact and bank details, SU-07-R7); only Full access shows and changes them.
 - **SU-16-R6** [DRAFT] An account can sign in only between its start and expiry dates and while active. A restricted
   account signs in only from its listed IP addresses or subnets.
 - **SU-16-R7** [DRAFT] There is always at least one active Super Administrator; the last one cannot be deactivated or
