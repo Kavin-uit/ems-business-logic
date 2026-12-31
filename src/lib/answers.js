@@ -11,8 +11,8 @@ const inBrowser = () => {
 
 /**
  * The client's answers, by question code. They are saved in the project (questions/answers.json) through the server that
- * shows this page; when there is none, in this browser only (`kept` is then "browser"). When they cannot be loaded, `kept` is
- * "failed" and nothing can be answered, so no answer is given to a page that would lose it.
+ * shows this page; when there is none, in this browser only (`kept` is then "browser"). Online, someone without the full
+ * link may only read them ("reader"). When they cannot be loaded, `kept` is "failed" and nothing can be answered, so no answer is given to a page that would lose it.
  */
 export function useAnswers() {
   const [answers, setAnswers] = useState(null)
@@ -26,7 +26,10 @@ export function useAnswers() {
         const isServer = r.headers.get('content-type')?.includes('json')
         const all = isServer && r.ok ? await r.json() : null
         if (gone) return
-        if (all) setAnswers(all)
+        if (all) {
+          if (r.headers.get('x-may-save') === 'no') setKept('reader')
+          setAnswers(all)
+        }
         else if (isServer) setKept('failed')
         else {
           setKept('browser')

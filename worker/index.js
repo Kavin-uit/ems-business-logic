@@ -2,7 +2,8 @@ import { checkAnswer, MAX_BODY } from '../questions/check.js'
 
 /**
  * The online app (Cloudflare Worker): the built page, and the client's answers in a D1 database.
- * Nothing is shown without the access key. The private link carries it once (/?key=...), then a cookie remembers it.
+ * Everyone may read it. Only someone with the access key may save an answer: the full link carries the key once (/?key=...),
+ * then a cookie remembers it.
  */
 const COOKIE = 'ems_access'
 const encoder = new TextEncoder()
@@ -20,30 +21,31 @@ const HEADERS = {
 const reply = (status, body, headers = {}) => new Response(body, { status, headers: { ...HEADERS, 'Cache-Control': 'no-store', ...headers } })
 const json = (status, body) => reply(status, JSON.stringify(body), { 'Content-Type': 'application/json' })
 
-const LOCKED = `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Private page</title>
-<body style="font:16px/1.5 system-ui,sans-serif;max-width:32rem;margin:15vh auto;padding:0 1rem;color:#0f172a"><h1 style="font-size:1.4rem">This page is private</h1>
-<p>Please open it with the full link you were sent.</p></body></html>`
+const WRONG_KEY = `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wrong link</title>
+<body style="font:16px/1.5 system-ui,sans-serif;max-width:32rem;margin:15vh auto;padding:0 1rem;color:#0f172a"><h1 style="font-size:1.4rem">This link is not right</h1>
+<p>Please open the full link you were sent, or <a href="/">read the pages without it</a>.</p></body></html>`
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url)
-    if (!env.ACCESS_KEY) return reply(503, 'The access key is not set.')
-    const pass = hex(await digest(`cookie:${env.ACCESS_KEY}`))
+    // Without the secret nobody can save; reading goes on.
+    const pass = env.ACCESS_KEY ? hex(await digest(`cookie:${env.ACCESS_KEY}`)) : null
 
     const key = url.searchParams.get('key')
     if (key !== null && request.method === 'GET') {
-      if (!(await same(key, env.ACCESS_KEY))) return reply(401, LOCKED, { 'Content-Type': 'text/html' })
+      if (!pass || !(await same(key, env.ACCESS_KEY))) return reply(401, WRONG_KEY, { 'Content-Type': 'text/html' })
       // The key leaves the address bar; what follows "#" in the link is kept by the browser.
       return reply(302, null, { Location: '/', 'Set-Cookie': `${COOKIE}=${pass}; Path=/; Max-Age=15552000; HttpOnly; Secure; SameSite=Lax` })
     }
     const cookie = new RegExp(`(?:^|;\\s*)${COOKIE}=([^;]*)`).exec(request.headers.get('Cookie') ?? '')?.[1] ?? ''
-    const isApi = url.pathname === '/api/answers' || url.pathname.startsWith('/api/')
-    if (!(await same(cookie, pass))) {
-      return isApi ? json(401, { problem: 'Not saved: please open the page again with the full link you were sent.' }) : reply(401, LOCKED, { 'Content-Type': 'text/html' })
-    }
-    if (isApi) {
+    const maySave = pass !== null && (await same(cookie, pass))
+    if (url.pathname.startsWith('/api/')) {
+      if (!maySave && request.method !== 'GET') return json(401, { problem: 'Not saved: please open the page again with the full link you were sent.' })
       try {
-        return await answers(request, url, env.DB)
+        const response = await answers(request, url, env.DB)
+        // The page shows the answers without boxes to change them when this says no.
+        response.headers.set('X-May-Save', maySave ? 'yes' : 'no')
+        return response
       } catch (e) {
         console.error(e)
         return json(500, { problem: 'The answer could not be saved. Please try again.' })

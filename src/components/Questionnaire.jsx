@@ -9,13 +9,14 @@ const EMPTY = { choices: [], other: '', note: '' }
 const MODULES = new Map(MENUS.flatMap((menu) => menu.modules.map((m) => [m.code, { ...m, menu }])))
 const moduleOf = (id) => MODULES.get(id.replace(/-Q\d+$/, ''))
 
-function QuestionCard({ question: q, number, count, answer, onSave }) {
+function QuestionCard({ question: q, number, count, answer, readOnly, onSave }) {
   const [draft, setDraft] = useState({ ...EMPTY, ...answer })
   const [otherOpen, setOtherOpen] = useState(Boolean(answer?.other))
   const [noteOpen, setNoteOpen] = useState(Boolean(answer?.note))
   const [state, setState] = useState({ busy: false, problem: '' })
   const module = moduleOf(q.id)
   const settled = Boolean(q.rule)
+  const closed = settled || readOnly
 
   const save = async (next) => {
     setDraft(next)
@@ -48,13 +49,13 @@ function QuestionCard({ question: q, number, count, answer, onSave }) {
   }
 
   const answered = isAnswered(answer)
-  const row = (on) => `flex cursor-pointer items-start gap-2.5 rounded-md border px-3 py-2 text-[14.5px] ${on ? 'border-indigo-500 bg-indigo-50 text-slate-900' : 'border-slate-200 text-slate-700 hover:border-indigo-300'}`
+  const row = (on) => `flex ${closed ? '' : 'cursor-pointer'} items-start gap-2.5 rounded-md border px-3 py-2 text-[14.5px] ${on ? 'border-indigo-500 bg-indigo-50 text-slate-900' : 'border-slate-200 text-slate-700 hover:border-indigo-300'}`
   const kind = q.multi ? 'checkbox' : 'radio'
   const box = 'mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-[14.5px] outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100'
 
   return (
     <li id={q.id} className={`relative rounded-lg border bg-white p-4 ${answered || settled ? 'border-emerald-300' : 'border-slate-200'}`}>
-      <fieldset disabled={settled}>
+      <fieldset disabled={closed}>
         <legend className="sr-only">{q.ask}</legend>
         <div className="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
           <span className="font-semibold tabular-nums text-slate-700">Question {number} of {count}</span>
@@ -92,7 +93,7 @@ function QuestionCard({ question: q, number, count, answer, onSave }) {
             <textarea rows={2} maxLength={2000} value={draft.note} placeholder="An exception, an amount, a date …" onChange={(e) => setDraft({ ...draft, note: e.target.value })} onBlur={() => saveText('note')} className={`${box} font-normal`} />
           </label>
         )}
-        {!settled && (
+        {!closed && (
           <div className="mt-2.5 flex gap-4 text-[13px] font-semibold">
             {!noteOpen && <button type="button" onClick={() => setNoteOpen(true)} className="text-indigo-700 hover:underline">Add a note</button>}
             {(answered || answer?.note) && <button type="button" onClick={clear} className="text-slate-500 hover:underline">Clear answer</button>}
@@ -148,6 +149,9 @@ export function Questionnaire({ answers, onSave, kept }) {
         <div role="progressbar" aria-label="Questions answered" aria-valuemin={0} aria-valuemax={all.length} aria-valuenow={total} className="h-2 overflow-hidden rounded-full bg-slate-100">
           <div className="h-full rounded-full bg-emerald-500 transition-[width]" style={{ width: `${(total / all.length) * 100}%` }} />
         </div>
+        {kept === 'reader' && (
+          <p className="mt-3 rounded bg-amber-50 px-3 py-2 text-[13.5px] text-amber-900">You can read the questions and answers here. To answer, please open the page with the full link you were sent.</p>
+        )}
         {kept === 'browser' && (
           <p className="mt-3 rounded bg-amber-50 px-3 py-2 text-[13.5px] text-amber-900">The answers are kept only in this browser. When you have finished, choose “Download the answers” and send us the file.</p>
         )}
@@ -172,7 +176,7 @@ export function Questionnaire({ answers, onSave, kept }) {
 
       {shown.length === 0 && <p className="rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-emerald-900">Every question in this part is answered. Thank you.</p>}
       <ol className="space-y-3">
-        {shown.map(({ q, number }) => <QuestionCard key={q.id} question={q} number={number} count={parts[at].items.length} answer={answers[q.id]} onSave={onSave} />)}
+        {shown.map(({ q, number }) => <QuestionCard key={q.id} question={q} number={number} count={parts[at].items.length} answer={answers[q.id]} readOnly={kept === 'reader'} onSave={onSave} />)}
       </ol>
       {next && (
         <button type="button" onClick={(e) => { choosePart(next.key); e.currentTarget.closest('main')?.scrollTo(0, 0) }} className="mt-5 rounded-md bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700">

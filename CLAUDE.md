@@ -71,8 +71,8 @@ A new open question needs a code in the logic file (the next free number, never 
 
 - Cloudflare Worker `ems-business-logic` with the D1 database of the same name, on the owner's free account (2026-12-30).
   `npm run deploy` checks the questions, builds, updates the database tables and publishes; it needs `npx wrangler login`.
-- It shows nothing without the access key: the private link is `https://<address>/?key=<key>#/questions`, and a cookie then
-  remembers it for 180 days. The key is the Worker secret `ACCESS_KEY`; this PC's copy is in `.dev.vars` (gitignored). Never
+- Everyone with the address may read it (owner, 2026-12-31), so nothing private belongs in these files. Saving an answer needs
+  the access key: the full link is `https://<address>/?key=<key>#/questions`, and a cookie then remembers it for 180 days. The key is the Worker secret `ACCESS_KEY`; this PC's copy is in `.dev.vars` (gitignored). Never
   commit the key or the address. To change it: new value in `.dev.vars`, then `npx wrangler secret bulk .dev.vars`; every
   old link and cookie stops working.
 - The answers live in its database. A page run on this PC saves to `questions/answers.json` only, not online.

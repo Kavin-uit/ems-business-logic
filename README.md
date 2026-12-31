@@ -9,7 +9,7 @@ that people and AI tools can understand how the college runs its exams and resul
 - **Questions for the college**: the open questions as multiple choice (`#/questions` in the viewer). Each answer is saved at
   once: online in the app's database, on this PC in `questions/answers.json`. `npm run questions` brings the online answers
   here and lists those still to be written into the rules.
-- **Online**: `npm run deploy` publishes it as a Cloudflare Worker with a D1 database, behind a private link (see CLAUDE.md).
+- **Online**: `npm run deploy` publishes it as a Cloudflare Worker with a D1 database, which everyone may read; answering needs the full link (see CLAUDE.md).
 
 ```
 logic/
