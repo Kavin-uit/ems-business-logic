@@ -56,3 +56,5 @@ translation is needed, date received, Used / Not used, remarks, and (optionally)
   of the paper already has a request. Choose another set name or edit that request." instead of "That reference number is
   already used in this cycle." (EP-05-R5). Same mistake as in Examiner Appointments (EP-06-R5). Seen on screen, app main
   5d09268.
+- (2026-12-31) "This subject in earlier cycles" also lists exams held later: opened for the NOV/DEC 2022 exam, CS1003
+  shows its request for the APR/MAY 2023 one. Seen on screen, app main 5d09268.

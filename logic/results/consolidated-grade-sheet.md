@@ -1,6 +1,6 @@
 # Consolidated Grade Sheet (UG) (RS-03)
 
-Menu: Results · Dev screen: `apps/client/src/features/grade-sheet`, `apps/server/src/grade-sheet` · Automation: `tests/results/04-consolidated-grade-sheet.spec.ts`, data `test-data/results/grade-sheet.data.ts`
+Menu: Results · Dev screen: `apps/client/src/features/grade-sheet`, `apps/server/src/grade-sheet` · Automation: `tests/results/06-consolidated-grade-sheet.spec.ts`, data `test-data/results/grade-sheet.data.ts`
 
 ## Purpose
 The final document a graduate receives: every course of the programme with its grade, the month and year it was

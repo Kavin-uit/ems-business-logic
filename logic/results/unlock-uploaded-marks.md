@@ -1,6 +1,6 @@
 # Unlock Uploaded Marks (RS-07)
 
-Menu: Results (a permission, not a screen) · Dev screen: the Unlock button on `TheoryMarkEntryPage.tsx` and `PracticalMarkEntryPage.tsx`; `apps/server/src/external-marks` (`unlock`) · Automation: none yet
+Menu: Results (a permission, not a screen) · Dev screen: the Unlock button on `TheoryMarkEntryPage.tsx` and `PracticalMarkEntryPage.tsx`; `apps/server/src/external-marks` (`unlock`) · Automation: the "opened again" tests of `tests/results/02-practical-mark-entry.spec.ts`; the supplementary sheet in `tests/results/01-theory-mark-entry.spec.ts`
 
 ## Purpose
 Uploaded marks are locked so that nobody can quietly change a student's mark. This permission lets a trusted person

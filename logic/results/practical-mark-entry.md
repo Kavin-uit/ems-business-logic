@@ -1,6 +1,6 @@
 # Practical Mark Entry (by Register No.) (RS-06)
 
-Menu: Results · Dev screen: `apps/client/src/features/external-marks/PracticalMarkEntryPage.tsx`, `apps/server/src/external-marks/practical-marks.service.ts` · Automation: `pages/results/PracticalMarkEntryPage.ts` (full flow only; own spec is a stub)
+Menu: Results · Dev screen: `apps/client/src/features/external-marks/PracticalMarkEntryPage.tsx`, `apps/server/src/external-marks/practical-marks.service.ts` · Automation: `tests/results/02-practical-mark-entry.spec.ts`, data `test-data/results/external-marks.data.ts`
 
 ## Purpose
 Records the end semester marks of laboratory courses, project work and vivas, and the practical part of

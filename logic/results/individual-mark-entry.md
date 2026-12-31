@@ -1,6 +1,6 @@
 # Individual Mark Entry (RS-02)
 
-Menu: Results · Dev screen: `apps/client/src/features/student-results/IndividualMarkEntryPage.tsx`, `apps/server/src/student-results` · Automation: `pages/results/IndividualMarkEntryPage.ts`, data `test-data/results/individual-mark-entry.data.ts` (full flow only; own spec is a stub)
+Menu: Results · Dev screen: `apps/client/src/features/student-results/IndividualMarkEntryPage.tsx`, `apps/server/src/student-results` · Automation: `tests/results/05-individual-mark-entry.spec.ts`, data `test-data/results/individual-mark-entry.data.ts`
 
 ## Purpose
 Looks up one student in one exam cycle and shows every paper they wrote with attendance, internal mark, end semester

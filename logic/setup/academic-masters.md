@@ -1,6 +1,6 @@
 # Entity Setting (SU-17)
 
-Menu: Setup · Dev screen: `apps/client/src/features/masters`, `apps/server/src/lookups` · Automation: no own spec yet (used by every Setup spec through `pages/setup/EntitySettingPage.ts`)
+Menu: Setup · Dev screen: `apps/client/src/features/masters`, `apps/server/src/lookups` · Automation: `tests/setup/16-entity-setting.spec.ts`, data `test-data/setup/entity-setting.data.ts`
 
 ## Purpose
 Entity Setting keeps the short lists every other screen chooses from: **batches** (admission years), **regulations**
@@ -43,5 +43,9 @@ Each entry shows where it is used (e.g. "12 students, 40 subjects").
   record, or added as a new entry?
 
 ## Known app gaps
-- (none recorded yet). To check: the automation notes say departments and boards added through "+" on Staff or
-  Subjects cannot be deleted from the UI; it is not yet confirmed whether this screen removes them when unused.
+- (2026-12-31) A year typed with fewer than four digits is refused, but the message is "Something went wrong. Please try
+  again." instead of "Enter a year such as 2025.", so the person is not told what to type. Seen on screen, app main 5d09268.
+- (2026-12-31) This screen still asks "Are you sure?" in the browser's own window, while every other screen uses the
+  app's own dialog. Only the look differs.
+- Checked on 2026-12-31: a department added with "+" on the Staff form appears here and can be deleted here while nobody
+  uses it.
